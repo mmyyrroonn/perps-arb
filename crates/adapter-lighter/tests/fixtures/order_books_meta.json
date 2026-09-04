@@ -1,0 +1,98 @@
+{
+  "code": 200,
+  "order_books": [
+    {
+      "symbol": "NVDA",
+      "market_id": 110,
+      "market_type": "perp",
+      "status": "active",
+      "supported_size_decimals": 3,
+      "supported_price_decimals": 3,
+      "min_base_amount": "0.050",
+      "taker_fee": "0.0000",
+      "maker_fee": "0.0000"
+    },
+    {
+      "symbol": "TSLA",
+      "market_id": 112,
+      "market_type": "perp",
+      "status": "active",
+      "supported_size_decimals": 4,
+      "supported_price_decimals": 2,
+      "min_base_amount": "0.0200",
+      "taker_fee": "0.0000",
+      "maker_fee": "0.0000"
+    },
+    {
+      "symbol": "HOOD",
+      "market_id": 108,
+      "market_type": "perp",
+      "status": "active",
+      "supported_size_decimals": 3,
+      "supported_price_decimals": 3,
+      "min_base_amount": "0.100",
+      "taker_fee": "0.0000",
+      "maker_fee": "0.0000"
+    },
+    {
+      "symbol": "MSFT",
+      "market_id": 115,
+      "market_type": "perp",
+      "status": "active",
+      "supported_size_decimals": 4,
+      "supported_price_decimals": 2,
+      "min_base_amount": "0.0100",
+      "taker_fee": "0.0000",
+      "maker_fee": "0.0000"
+    },
+    {
+      "symbol": "MU",
+      "market_id": 164,
+      "market_type": "perp",
+      "status": "active",
+      "supported_size_decimals": 4,
+      "supported_price_decimals": 2,
+      "min_base_amount": "0.0100",
+      "taker_fee": "0.0000",
+      "maker_fee": "0.0000"
+    },
+    {
+      "symbol": "SNDK",
+      "market_id": 139,
+      "market_type": "perp",
+      "status": "active",
+      "supported_size_decimals": 4,
+      "supported_price_decimals": 2,
+      "min_base_amount": "0.0100",
+      "taker_fee": "0.0000",
+      "maker_fee": "0.0000"
+    },
+    {
+      "symbol": "CRCL",
+      "market_id": 121,
+      "market_type": "perp",
+      "status": "active",
+      "supported_size_decimals": 3,
+      "supported_price_decimals": 3,
+      "min_base_amount": "0.100",
+      "taker_fee": "0.0000",
+      "maker_fee": "0.0000"
+    },
+    {
+      "symbol": "GONE",
+      "market_id": 999,
+      "market_type": "perp",
+      "status": "inactive",
+      "supported_size_decimals": 2,
+      "supported_price_decimals": 2
+    },
+    {
+      "symbol": "ETH/USDC",
+      "market_id": 2048,
+      "market_type": "spot",
+      "status": "active",
+      "supported_size_decimals": 4,
+      "supported_price_decimals": 2
+    }
+  ]
+}

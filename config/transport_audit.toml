@@ -1,0 +1,19 @@
+# V8 transport audit thresholds (Task 5).
+# This file contains only values consumed by the monitor runtime.
+# Queue capacity/block thresholds, shadow matching, leg skew, and Hyperliquid
+# REST-audit behavior are code-owned invariants rather than operator knobs.
+
+[ws_continuity]
+# A lane is healthy only after qualifying inbound WS activity within this window.
+# Missing or zero values use the fail-closed 10-second default.
+inbound_activity_timeout_ms = 10000
+
+[skew]
+# Soft bound on exchange clock offset samples (diagnostic).
+max_exchange_offset_ms = 1000
+
+[readiness]
+# Opportunities require FeedTrust::strict_usable.
+strict_usable_required = true
+# Continuous-ready timer resets if any required feed unready longer than this.
+unready_reset_timer_ms = 5000

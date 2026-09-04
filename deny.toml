@@ -1,0 +1,36 @@
+# cargo-deny supply-chain policy (review task T17).
+# Run locally: cargo deny check    CI: supply-chain job in ci.yml.
+
+[graph]
+all-features = true
+
+[advisories]
+# Fail on any RustSec advisory; unmaintained crates surface as warnings.
+version = 2
+yanked = "deny"
+
+[licenses]
+version = 2
+# Workspace crates are UNLICENSED (publish = false); third-party deps must
+# stay within this permissive allow list.
+allow = [
+  "MIT",
+  "Apache-2.0",
+  "Apache-2.0 WITH LLVM-exception",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "ISC",
+  "Unicode-3.0",
+  "CDLA-Permissive-2.0",
+]
+private = { ignore = true }
+
+[bans]
+multiple-versions = "warn"
+# Workspace path dependencies carry no version; external wildcards stay denied.
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

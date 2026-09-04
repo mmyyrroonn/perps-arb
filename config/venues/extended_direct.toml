@@ -1,0 +1,8 @@
+venue_code = "extended_direct"
+display_name = "Extended direct API"
+product_submarket = "TradFi Markets"
+rest_base_url = "https://api.starknet.extended.exchange/api/v1"
+ws_url = "wss://api.starknet.extended.exchange/ws"
+sequence_mode = "snapshot_delta"
+collateral = "USDC"
+notes = "API symbols often include _24_5; REST book may lack source ts → observation-only until known"

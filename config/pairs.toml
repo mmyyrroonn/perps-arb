@@ -1,0 +1,22 @@
+# M0 pair allowlist (PROMPT.md / V7).
+# Core pairs only — Extended is a candidate venue and is NOT an enabled core pair.
+# Order of venue_a / venue_b is insignificant (PairId normalizes).
+
+[[pairs]]
+venue_a = "hyperliquid_xyz"
+venue_b = "lighter_standard"
+enabled = true
+
+[[pairs]]
+venue_a = "hyperliquid_xyz"
+venue_b = "grvt"
+enabled = true
+
+[[pairs]]
+venue_a = "grvt"
+venue_b = "lighter_standard"
+enabled = true
+
+# Extended direct remains adapter/config/discovery capable (see venues/extended_direct.toml
+# and instruments listings) but is CandidateUnavailable until runtime validates public
+# REST/WS semantics. Do not enable HL↔Extended (or any Extended pair) as a core pair.

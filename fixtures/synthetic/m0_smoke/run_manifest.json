@@ -1,0 +1,13 @@
+{
+  "run_id": "m0_smoke",
+  "started_at_utc": "2026-07-16T17:04:22+00:00",
+  "config_dir": "config",
+  "data_dir": "fixtures/synthetic/m0_smoke",
+  "structural_config_hash": "a0e01b239ab0215a1e5c997394c24c12caa62ed83c9e8ff35624546dfa337987",
+  "instrument_metadata_version": "fca4dd63cf2796d203694d2a1a44a1b7c7c60bf419d07217cd3a04440930d911",
+  "fee_version": "fixture-2026-07-13",
+  "execution_port": "NullExecution",
+  "mode": "fixture",
+  "planned_stop": false,
+  "notes": "M0 monitor mode=fixture"
+}

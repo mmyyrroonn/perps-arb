@@ -1,0 +1,178 @@
+{
+  "version": "2026-07-13-hft-monitor-v1",
+  "mode": "public_market_data_only",
+  "no_trading": true,
+  "canonical_scope": {
+    "tickers": [
+      "NVDA",
+      "TSLA",
+      "MU",
+      "SNDK",
+      "CRCL",
+      "MSFT"
+    ],
+    "mapping_rule": "仅 exact ticker；GOOG 与 GOOGL 不自动合并；股票/ADR/ETF、指数、篮子、私募映射分层",
+    "required_fields": [
+      "canonical_ticker",
+      "venue_symbol",
+      "instrument_type",
+      "contract_multiplier",
+      "quote_asset",
+      "collateral_asset",
+      "tick_size",
+      "lot_size",
+      "trading_hours",
+      "oracle_provider",
+      "funding_interval"
+    ]
+  },
+  "venues": [
+    {
+      "venue": "Hyperliquid xyz",
+      "transport": "WS+REST",
+      "snapshot": "POST https://api.hyperliquid.xyz/info type=l2Book",
+      "recovery": "每块全量簿；无sequence；重连丢弃旧generation",
+      "event_ts": "time ms"
+    },
+    {
+      "venue": "GRVT",
+      "transport": "WS+REST",
+      "snapshot": "POST https://market-data.grvt.io/full/v1/book",
+      "recovery": "snapshot+delta+sequence",
+      "event_ts": "event_time ns"
+    },
+    {
+      "venue": "Lighter",
+      "transport": "WS+REST",
+      "snapshot": "GET https://mainnet.zklighter.elliot.ai/api/v1/orderBookOrders",
+      "recovery": "nonce/begin_nonce；重连重建",
+      "event_ts": "WS timestamp；REST仅client receive"
+    },
+    {
+      "venue": "Extended",
+      "transport": "WS+REST",
+      "snapshot": "GET https://api.starknet.extended.exchange/api/v1/info/markets/{market}/orderbook",
+      "recovery": "snapshot+delta，gap后重建",
+      "event_ts": "REST仅client receive"
+    },
+    {
+      "venue": "Helix/Injective",
+      "transport": "gRPC+stream",
+      "snapshot": "IndexerGrpcDerivativesApi.fetchOrderbookV2",
+      "recovery": "sequence+streamOrderbookUpdates",
+      "event_ts": "level timestamp仅订单更新时间"
+    }
+  ],
+  "target_notionals_usd": [
+    1000,
+    5000,
+    10000,
+    50000
+  ],
+  "fees_bps_per_fill": {
+    "Hyperliquid xyz": {
+      "maker": 0.3,
+      "taker": 0.9,
+      "formula": "1.5/4.5bp base × HIP3 scale2 × growth0.1；direct builder code 0"
+    },
+    "GRVT": {
+      "maker": -0.01,
+      "taker": 4.5
+    },
+    "Lighter Standard": {
+      "maker": 0,
+      "taker": 0,
+      "injected_latency_ms": {
+        "maker": 200,
+        "cancel": 200,
+        "taker": 300
+      }
+    },
+    "Extended direct API": {
+      "maker": 0,
+      "taker": 2.5,
+      "builder_fee": 0
+    },
+    "Helix/Injective": {
+      "maker": 0.01,
+      "taker": 0.01
+    }
+  },
+  "event_schema": {
+    "raw_book": [
+      "venue",
+      "venue_symbol",
+      "canonical_ticker",
+      "source_event_ts_ns",
+      "client_receive_ts_ns",
+      "sequence",
+      "book_generation",
+      "side",
+      "price",
+      "size",
+      "level_order_count"
+    ],
+    "normalized_book": [
+      "canonical_ticker",
+      "venue",
+      "best_bid",
+      "best_ask",
+      "mid",
+      "spread_bps",
+      "depth_1bps_usd",
+      "depth_5bps_usd",
+      "depth_10bps_usd",
+      "age_ms",
+      "gap_flag",
+      "stale_flag"
+    ],
+    "pair_event": [
+      "event_id",
+      "ticker",
+      "venue_a",
+      "venue_b",
+      "size_usd",
+      "direction",
+      "sell_bid_vwap",
+      "buy_ask_vwap",
+      "gross_entry_bps",
+      "entry_fee_bps",
+      "roundtrip_fee_floor_bps",
+      "maker_taker_fee_floor_bps",
+      "pair_receive_skew_ms",
+      "edge_duration_ms",
+      "capacity_usd",
+      "decision_reason"
+    ]
+  },
+  "formulas": {
+    "gross_entry_bps": "(sell_bid_vwap / buy_ask_vwap - 1) * 10000",
+    "taker_taker_roundtrip_fee_bps": "2 * (taker_fee_a + taker_fee_b)",
+    "maker_taker_roundtrip_fee_bps": "min(maker_a+taker_b+taker_a+taker_b, taker_a+maker_b+taker_a+taker_b)",
+    "production_alert_floor": "p95_complete_execution_cost_bps + p95_latency_adverse_bps + p95_failed_leg_bps + max(5, 0.5*p95_complete_execution_cost_bps)",
+    "snapshot_fee_only_floor": "roundtrip_fee_floor_bps + max(5,0.5*roundtrip_fee_floor_bps)"
+  },
+  "stale_rules": {
+    "max_pair_receive_skew_ms": 50,
+    "max_source_age_ms": 250,
+    "unknown_source_time": "只记录，不进入严格机会统计",
+    "gap": "任何sequence/nonce缺口立即废弃本地簿并换book_generation"
+  },
+  "acceptance_gates": [
+    "覆盖美股常规时段、盘前、盘后、隔夜/闭市、周末五类市场状态，并分别输出样本，而不是混成一个均值",
+    "核心pair每个ticker累计至少100000个双方都健康且pair_receive_skew<=50ms的同步状态；达不到时只报告数据可用率",
+    "每个venue的sequence/nonce gap率、stale率、重连恢复时间都有分位数；有效事件覆盖率>=99.9%才进入paper",
+    "把超过动态alert floor的事件按持续>=50/100/250/500ms分桶；每个pair/ticker/时段至少30个事件才估计可重复频率，少于30只给上限",
+    "对$1K/$5K/$10K/$50K分别统计可填充率、毛差、taker-taker净差、maker-taker净差和容量衰减",
+    "maker-taker升级前，paper queue模型至少产生1000个可追踪挂单意图，记录未成交、部分成交、adverse selection与撤单延迟；不假设maker必成",
+    "任何候选必须在费用、平台注入延迟、p95网络延迟与失败退出后仍达到5bp安全缓冲"
+  ],
+  "prohibited": [
+    "真实订单",
+    "真实API key或私钥",
+    "提现权限",
+    "Variational跨平台套利/botting",
+    "把REST异步快照当原子数据"
+  ]
+}
+

@@ -1,0 +1,16 @@
+{
+  "result": {
+    "event_time": "1720870000123000000",
+    "instrument": "NVDA_USDT_Perp",
+    "bids": [
+      { "price": "208.39", "size": "12.5", "num_orders": 2 },
+      { "price": "208.35", "size": "20.1", "num_orders": 1 },
+      { "price": "208.30", "size": "5.0", "num_orders": 1 }
+    ],
+    "asks": [
+      { "price": "208.42", "size": "10.0", "num_orders": 1 },
+      { "price": "208.45", "size": "15.25", "num_orders": 1 },
+      { "price": "208.50", "size": "30.0", "num_orders": 2 }
+    ]
+  }
+}

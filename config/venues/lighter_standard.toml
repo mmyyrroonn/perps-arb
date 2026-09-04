@@ -1,0 +1,25 @@
+venue_code = "lighter_standard"
+display_name = "Lighter Standard"
+product_submarket = "RWA Perps"
+rest_base_url = "https://mainnet.zklighter.elliot.ai/api/v1"
+ws_url = "wss://mainnet.zklighter.elliot.ai/stream"
+sequence_mode = "nonce_begin_nonce"
+collateral = "USDC"
+notes = "Standard account 0/0 fees; maker/cancel 200ms taker 300ms platform delay; Pyth Lazer oracle"
+
+# --- V8 public-feed contract (normative target; RED tests assert these) ---
+# Official: multiplex order_book/{MARKET_INDEX}; initial snapshot then 50ms batches;
+# continuity: current begin_nonce == previous nonce. Offset is diagnostic only.
+# V7 defect: one WS per symbol instead of six subscriptions on one session.
+v8_ws_url = "wss://mainnet.zklighter.elliot.ai/stream"
+v8_stream_format = "order_book/{MARKET_INDEX}"
+v8_multiplex = true
+v8_core_ticker_subscriptions = 6
+v8_continuity = "begin_nonce_equals_previous_nonce"
+v8_batch_interval_ms = 50
+v8_client_keepalive_seconds = 120
+v8_auth = "none_public_order_book"
+v8_limits_ws_connections_per_ip = 255
+v8_limits_subscriptions_per_connection = 500
+v8_limits_client_messages_per_min = 200
+v8_limits_max_inflight = 50

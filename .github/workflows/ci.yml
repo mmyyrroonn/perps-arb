@@ -1,0 +1,113 @@
+name: ci
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  RUST_BACKTRACE: "1"
+
+jobs:
+  # Primary platform: the project is developed and soaked on Windows.
+  windows:
+    name: windows (required)
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          # Keep in sync with rust-toolchain.toml.
+          toolchain: "1.97"
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: rustfmt
+        run: cargo fmt --all --check
+      - name: clippy (deny warnings)
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: tests
+        run: cargo test --workspace
+      - name: no-live scanner self-test
+        shell: pwsh
+        run: ./scripts/tests/no_live_scan_self_test.ps1
+      - name: no-live scan
+        shell: pwsh
+        run: ./scripts/no_live_scan.ps1
+      - name: utf-8 + mojibake validation
+        shell: pwsh
+        run: ./scripts/validate_utf8.ps1
+
+  # Supply chain: RustSec advisories, license policy, bans, sources
+  # (deny.toml). Green as of 2026-07-26 with zero unaddressed advisories.
+  supply-chain:
+    name: supply-chain (cargo-deny)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          command: check
+
+  # Coverage baseline (T24): lcov + summary published as an artifact on every
+  # run. Observational — runs on the untested-in-prod Linux platform and must
+  # not gate merges; flip continue-on-error off once the Linux leg is stable.
+  coverage:
+    name: coverage (observational)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.97"
+          components: llvm-tools-preview
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-llvm-cov
+      - uses: Swatinem/rust-cache@v2
+      - name: coverage (lcov + summary)
+        run: |
+          cargo llvm-cov --workspace --lcov --output-path lcov.info
+          cargo llvm-cov report --summary-only | tee coverage-summary.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage
+          path: |
+            lcov.info
+            coverage-summary.txt
+
+  # Observational leg: surfaces Windows-only assumptions (paths, encodings,
+  # file locking). Flip continue-on-error off once it has proven stable.
+  linux:
+    name: linux (observational)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.97"
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: rustfmt
+        run: cargo fmt --all --check
+      - name: clippy (deny warnings)
+        run: cargo clippy --workspace --all-targets -- -D warnings
+      - name: tests
+        run: cargo test --workspace
+      - name: no-live scanner self-test
+        run: bash scripts/tests/no_live_scan_self_test.sh
+      - name: no-live scan
+        run: bash scripts/no_live_scan.sh
+      - name: utf-8 + mojibake validation
+        shell: pwsh
+        run: ./scripts/validate_utf8.ps1

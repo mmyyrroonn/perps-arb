@@ -1,0 +1,2705 @@
+{
+  "generated_at_utc": "2026-07-13T12:25:15.624Z",
+  "synchronized_snapshot_id": "sync_20260713T122322517Z",
+  "method": "每ticker五场所Promise.allSettled；单接口失败最多重试3次；request_ms为最终成功尝试时间，因此重试会显式扩大pair skew",
+  "stale_rule": "skew>1000ms，或存在venue/source/best-order time且age>2000ms",
+  "important": "Helix level timestamp是订单更新时间，不是整簿snapshot time；Lighter/Extended REST无source time，只能标unknown",
+  "discovery_snapshots": [
+    {
+      "snapshot_id": "discovery_20260713T120629Z",
+      "snapshot_origin": "独立发现代理；capture window约1秒，仅BBO+前10档合计",
+      "ticker": "NVDA",
+      "venue": "GRVT",
+      "request_ts_utc": "2026-07-13T12:06:29Z",
+      "receive_ts_utc": "2026-07-13T12:06:30Z",
+      "timestamp_semantics": "approx_capture_window",
+      "best_bid": 208.29,
+      "best_ask": 208.34,
+      "bbo_spread_bps": 2.4,
+      "bid_depth_10_usd": 126885,
+      "ask_depth_10_usd": 126142,
+      "stale_flag": "unknown",
+      "endpoint": "POST /full/v1/book"
+    },
+    {
+      "snapshot_id": "discovery_20260713T120629Z",
+      "snapshot_origin": "独立发现代理；capture window约1秒，仅BBO+前10档合计",
+      "ticker": "NVDA",
+      "venue": "Hyperliquid xyz",
+      "request_ts_utc": "2026-07-13T12:06:29Z",
+      "receive_ts_utc": "2026-07-13T12:06:30Z",
+      "timestamp_semantics": "approx_capture_window",
+      "best_bid": 208.39,
+      "best_ask": 208.42,
+      "bbo_spread_bps": 1.44,
+      "bid_depth_10_usd": 77853,
+      "ask_depth_10_usd": 240992,
+      "stale_flag": "unknown",
+      "endpoint": "POST /info type=l2Book"
+    },
+    {
+      "snapshot_id": "discovery_20260713T120629Z",
+      "snapshot_origin": "独立发现代理；capture window约1秒，仅BBO+前10档合计",
+      "ticker": "NVDA",
+      "venue": "Lighter",
+      "request_ts_utc": "2026-07-13T12:06:29Z",
+      "receive_ts_utc": "2026-07-13T12:06:30Z",
+      "timestamp_semantics": "approx_capture_window",
+      "best_bid": 208.261,
+      "best_ask": 208.262,
+      "bbo_spread_bps": 0.048,
+      "bid_depth_10_usd": 70091,
+      "ask_depth_10_usd": 24225,
+      "stale_flag": "unknown",
+      "endpoint": "GET /api/v1/orderBookOrders"
+    },
+    {
+      "snapshot_id": "discovery_20260713T120629Z",
+      "snapshot_origin": "独立发现代理；capture window约1秒，仅BBO+前10档合计",
+      "ticker": "NVDA",
+      "venue": "Extended",
+      "request_ts_utc": "2026-07-13T12:06:29Z",
+      "receive_ts_utc": "2026-07-13T12:06:30Z",
+      "timestamp_semantics": "approx_capture_window",
+      "best_bid": 208.28,
+      "best_ask": 208.35,
+      "bbo_spread_bps": 3.36,
+      "bid_depth_10_usd": 70968,
+      "ask_depth_10_usd": 72030,
+      "stale_flag": "unknown",
+      "endpoint": "GET /api/v1/info/markets/{market}/orderbook"
+    },
+    {
+      "snapshot_id": "discovery_20260713T120636Z",
+      "snapshot_origin": "独立发现代理；capture window<0.35秒，仅BBO+前10档合计",
+      "ticker": "TSLA",
+      "venue": "GRVT",
+      "request_ts_utc": "2026-07-13T12:06:36Z",
+      "receive_ts_utc": "2026-07-13T12:06:37Z",
+      "timestamp_semantics": "approx_capture_window",
+      "best_bid": 404.33,
+      "best_ask": 404.34,
+      "bbo_spread_bps": 0.247,
+      "bid_depth_10_usd": 88701,
+      "ask_depth_10_usd": 63991,
+      "stale_flag": "unknown",
+      "endpoint": "POST /full/v1/book"
+    },
+    {
+      "snapshot_id": "discovery_20260713T120636Z",
+      "snapshot_origin": "独立发现代理；capture window<0.35秒，仅BBO+前10档合计",
+      "ticker": "TSLA",
+      "venue": "Hyperliquid xyz",
+      "request_ts_utc": "2026-07-13T12:06:36Z",
+      "receive_ts_utc": "2026-07-13T12:06:37Z",
+      "timestamp_semantics": "approx_capture_window",
+      "best_bid": 404.23,
+      "best_ask": 404.25,
+      "bbo_spread_bps": 0.495,
+      "bid_depth_10_usd": 16226,
+      "ask_depth_10_usd": 85583,
+      "stale_flag": "unknown",
+      "endpoint": "POST /info type=l2Book"
+    },
+    {
+      "snapshot_id": "discovery_20260713T120636Z",
+      "snapshot_origin": "独立发现代理；capture window<0.35秒，仅BBO+前10档合计",
+      "ticker": "TSLA",
+      "venue": "Lighter",
+      "request_ts_utc": "2026-07-13T12:06:36Z",
+      "receive_ts_utc": "2026-07-13T12:06:37Z",
+      "timestamp_semantics": "approx_capture_window",
+      "best_bid": 404.07,
+      "best_ask": 404.23,
+      "bbo_spread_bps": 3.959,
+      "bid_depth_10_usd": 74438,
+      "ask_depth_10_usd": 36674,
+      "stale_flag": "unknown",
+      "endpoint": "GET /api/v1/orderBookOrders"
+    },
+    {
+      "snapshot_id": "discovery_20260713T120636Z",
+      "snapshot_origin": "独立发现代理；capture window<0.35秒，仅BBO+前10档合计",
+      "ticker": "TSLA",
+      "venue": "Extended",
+      "request_ts_utc": "2026-07-13T12:06:36Z",
+      "receive_ts_utc": "2026-07-13T12:06:37Z",
+      "timestamp_semantics": "approx_capture_window",
+      "best_bid": 403.93,
+      "best_ask": 404.05,
+      "bbo_spread_bps": 2.97,
+      "bid_depth_10_usd": 46708,
+      "ask_depth_10_usd": 41600,
+      "stale_flag": "unknown",
+      "endpoint": "GET /api/v1/info/markets/{market}/orderbook"
+    }
+  ],
+  "synchronized_books": [
+    {
+      "ticker": "NVDA",
+      "books": [
+        {
+          "venue": "Hyperliquid xyz",
+          "request_ms": 1783945407827,
+          "receive_ms": 1783945408067,
+          "source_ts_ms": 1783945406990,
+          "bids": [
+            {
+              "price": 208.18,
+              "size": 4.818
+            },
+            {
+              "price": 208.17,
+              "size": 12.703
+            },
+            {
+              "price": 208.16,
+              "size": 15.701
+            },
+            {
+              "price": 208.15,
+              "size": 407.064
+            },
+            {
+              "price": 208.14,
+              "size": 108.636
+            },
+            {
+              "price": 208.13,
+              "size": 36.87
+            },
+            {
+              "price": 208.12,
+              "size": 13.417
+            },
+            {
+              "price": 208.11,
+              "size": 45.646
+            },
+            {
+              "price": 208.1,
+              "size": 25.562
+            },
+            {
+              "price": 208.09,
+              "size": 40.76
+            },
+            {
+              "price": 208.08,
+              "size": 2.312
+            },
+            {
+              "price": 208.07,
+              "size": 98.477
+            },
+            {
+              "price": 208.06,
+              "size": 45.533
+            },
+            {
+              "price": 208.05,
+              "size": 322.814
+            },
+            {
+              "price": 208.04,
+              "size": 562.532
+            },
+            {
+              "price": 208.03,
+              "size": 9.707
+            },
+            {
+              "price": 208.02,
+              "size": 0.8
+            },
+            {
+              "price": 208.01,
+              "size": 2.932
+            },
+            {
+              "price": 208,
+              "size": 201.951
+            },
+            {
+              "price": 207.99,
+              "size": 120.128
+            }
+          ],
+          "asks": [
+            {
+              "price": 208.19,
+              "size": 3.37
+            },
+            {
+              "price": 208.21,
+              "size": 5.771
+            },
+            {
+              "price": 208.22,
+              "size": 6.559
+            },
+            {
+              "price": 208.23,
+              "size": 25.165
+            },
+            {
+              "price": 208.24,
+              "size": 40.124
+            },
+            {
+              "price": 208.25,
+              "size": 22.386
+            },
+            {
+              "price": 208.26,
+              "size": 50.609
+            },
+            {
+              "price": 208.27,
+              "size": 6.559
+            },
+            {
+              "price": 208.28,
+              "size": 5.65
+            },
+            {
+              "price": 208.29,
+              "size": 411.104
+            },
+            {
+              "price": 208.3,
+              "size": 143.392
+            },
+            {
+              "price": 208.31,
+              "size": 51.976
+            },
+            {
+              "price": 208.32,
+              "size": 68.537
+            },
+            {
+              "price": 208.33,
+              "size": 9.642
+            },
+            {
+              "price": 208.34,
+              "size": 2.448
+            },
+            {
+              "price": 208.35,
+              "size": 34.285
+            },
+            {
+              "price": 208.36,
+              "size": 12.31
+            },
+            {
+              "price": 208.37,
+              "size": 66.929
+            },
+            {
+              "price": 208.38,
+              "size": 7.017
+            },
+            {
+              "price": 208.39,
+              "size": 6.964
+            }
+          ],
+          "endpoint": "POST /info type=l2Book"
+        },
+        {
+          "venue": "GRVT",
+          "request_ms": 1783945402517,
+          "receive_ms": 1783945402843,
+          "source_ts_ms": 1783945401150,
+          "source_ts_ns": "1783945401150000000",
+          "bids": [
+            {
+              "price": 208.1,
+              "size": 4.77
+            },
+            {
+              "price": 208.08,
+              "size": 12.25
+            },
+            {
+              "price": 208.02,
+              "size": 63.45
+            },
+            {
+              "price": 207.96,
+              "size": 126.03
+            },
+            {
+              "price": 207.95,
+              "size": 1.42
+            },
+            {
+              "price": 207.89,
+              "size": 203.81
+            },
+            {
+              "price": 207.86,
+              "size": 60.06
+            },
+            {
+              "price": 207.83,
+              "size": 211.64
+            },
+            {
+              "price": 207.76,
+              "size": 211.69
+            },
+            {
+              "price": 207.7,
+              "size": 125.95
+            },
+            {
+              "price": 207.64,
+              "size": 211.79
+            },
+            {
+              "price": 207.57,
+              "size": 211.84
+            },
+            {
+              "price": 207.51,
+              "size": 156.01
+            },
+            {
+              "price": 207.49,
+              "size": 8.06
+            },
+            {
+              "price": 207.45,
+              "size": 211.94
+            },
+            {
+              "price": 207.38,
+              "size": 211.99
+            },
+            {
+              "price": 207.33,
+              "size": 63.05
+            },
+            {
+              "price": 207.27,
+              "size": 138.89
+            },
+            {
+              "price": 207.21,
+              "size": 158.2
+            },
+            {
+              "price": 207.15,
+              "size": 70.67
+            },
+            {
+              "price": 207.09,
+              "size": 129.36
+            },
+            {
+              "price": 207.04,
+              "size": 16.4
+            },
+            {
+              "price": 206.98,
+              "size": 212.35
+            },
+            {
+              "price": 206.3,
+              "size": 0.03
+            },
+            {
+              "price": 205.61,
+              "size": 16.13
+            },
+            {
+              "price": 204.75,
+              "size": 0.03
+            },
+            {
+              "price": 203.2,
+              "size": 0.03
+            },
+            {
+              "price": 202.85,
+              "size": 1.29
+            },
+            {
+              "price": 202.1,
+              "size": 0.14
+            },
+            {
+              "price": 201.65,
+              "size": 0.03
+            },
+            {
+              "price": 200.95,
+              "size": 1.55
+            },
+            {
+              "price": 200.1,
+              "size": 0.03
+            },
+            {
+              "price": 198.86,
+              "size": 1.55
+            },
+            {
+              "price": 198.55,
+              "size": 0.03
+            },
+            {
+              "price": 197,
+              "size": 0.03
+            },
+            {
+              "price": 195.74,
+              "size": 1.55
+            },
+            {
+              "price": 195.34,
+              "size": 0.23
+            },
+            {
+              "price": 180,
+              "size": 2
+            }
+          ],
+          "asks": [
+            {
+              "price": 208.16,
+              "size": 9.26
+            },
+            {
+              "price": 208.18,
+              "size": 26.11
+            },
+            {
+              "price": 208.24,
+              "size": 148.65
+            },
+            {
+              "price": 208.27,
+              "size": 61.32
+            },
+            {
+              "price": 208.28,
+              "size": 1.42
+            },
+            {
+              "price": 208.3,
+              "size": 108.23
+            },
+            {
+              "price": 208.33,
+              "size": 1.42
+            },
+            {
+              "price": 208.36,
+              "size": 166.85
+            },
+            {
+              "price": 208.42,
+              "size": 69.38
+            },
+            {
+              "price": 208.48,
+              "size": 161.76
+            },
+            {
+              "price": 208.55,
+              "size": 210.98
+            },
+            {
+              "price": 208.61,
+              "size": 210.91
+            },
+            {
+              "price": 208.66,
+              "size": 45.24
+            },
+            {
+              "price": 208.72,
+              "size": 154.46
+            },
+            {
+              "price": 208.79,
+              "size": 210.73
+            },
+            {
+              "price": 208.85,
+              "size": 132.35
+            },
+            {
+              "price": 208.91,
+              "size": 174.04
+            },
+            {
+              "price": 208.97,
+              "size": 208.93
+            },
+            {
+              "price": 208.98,
+              "size": 8.06
+            },
+            {
+              "price": 209.03,
+              "size": 210.49
+            },
+            {
+              "price": 209.1,
+              "size": 210.42
+            },
+            {
+              "price": 209.15,
+              "size": 19.86
+            },
+            {
+              "price": 209.2,
+              "size": 40.89
+            },
+            {
+              "price": 209.25,
+              "size": 1.81
+            },
+            {
+              "price": 209.4,
+              "size": 0.03
+            },
+            {
+              "price": 210.77,
+              "size": 16.14
+            },
+            {
+              "price": 210.95,
+              "size": 0.03
+            },
+            {
+              "price": 212.5,
+              "size": 0.03
+            },
+            {
+              "price": 213.49,
+              "size": 1.29
+            },
+            {
+              "price": 214.05,
+              "size": 0.03
+            },
+            {
+              "price": 215.54,
+              "size": 1.55
+            },
+            {
+              "price": 215.6,
+              "size": 0.03
+            },
+            {
+              "price": 217.15,
+              "size": 0.03
+            },
+            {
+              "price": 217.62,
+              "size": 1.55
+            },
+            {
+              "price": 218,
+              "size": 30
+            },
+            {
+              "price": 218.7,
+              "size": 0.03
+            },
+            {
+              "price": 220.25,
+              "size": 0.03
+            },
+            {
+              "price": 220.74,
+              "size": 1.55
+            },
+            {
+              "price": 221.8,
+              "size": 0.03
+            },
+            {
+              "price": 223.35,
+              "size": 0.03
+            },
+            {
+              "price": 224.9,
+              "size": 0.03
+            },
+            {
+              "price": 226.45,
+              "size": 0.03
+            },
+            {
+              "price": 228,
+              "size": 0.03
+            },
+            {
+              "price": 13000000,
+              "size": 0.01
+            }
+          ],
+          "endpoint": "POST /full/v1/book"
+        },
+        {
+          "venue": "Lighter",
+          "request_ms": 1783945402517,
+          "receive_ms": 1783945402801,
+          "source_ts_ms": null,
+          "bids": [
+            {
+              "price": 208.1,
+              "size": 1.839
+            },
+            {
+              "price": 208.098,
+              "size": 0.35
+            },
+            {
+              "price": 208.074,
+              "size": 23.7
+            },
+            {
+              "price": 208.055,
+              "size": 29.772
+            },
+            {
+              "price": 208.053,
+              "size": 0.481
+            },
+            {
+              "price": 208.039,
+              "size": 29.772
+            },
+            {
+              "price": 208.025,
+              "size": 29.772
+            },
+            {
+              "price": 208.016,
+              "size": 2.519
+            },
+            {
+              "price": 208.014,
+              "size": 0.84
+            },
+            {
+              "price": 208.001,
+              "size": 39.697
+            },
+            {
+              "price": 207.989,
+              "size": 51.841
+            },
+            {
+              "price": 207.988,
+              "size": 5.154
+            },
+            {
+              "price": 207.978,
+              "size": 3.825
+            },
+            {
+              "price": 207.974,
+              "size": 128.694
+            },
+            {
+              "price": 207.971,
+              "size": 39.697
+            },
+            {
+              "price": 207.953,
+              "size": 9.084
+            },
+            {
+              "price": 207.941,
+              "size": 5.737
+            },
+            {
+              "price": 207.929,
+              "size": 121.224
+            },
+            {
+              "price": 207.897,
+              "size": 7.65
+            },
+            {
+              "price": 207.874,
+              "size": 347.987
+            },
+            {
+              "price": 207.866,
+              "size": 16.805
+            },
+            {
+              "price": 207.856,
+              "size": 96.127
+            },
+            {
+              "price": 207.801,
+              "size": 18.7
+            },
+            {
+              "price": 207.792,
+              "size": 4.812
+            },
+            {
+              "price": 207.784,
+              "size": 347.987
+            },
+            {
+              "price": 207.764,
+              "size": 347.987
+            },
+            {
+              "price": 207.756,
+              "size": 10.923
+            },
+            {
+              "price": 207.756,
+              "size": 124.99
+            },
+            {
+              "price": 207.752,
+              "size": 38.249
+            },
+            {
+              "price": 207.733,
+              "size": 96.127
+            },
+            {
+              "price": 207.732,
+              "size": 141.099
+            },
+            {
+              "price": 207.684,
+              "size": 347.987
+            },
+            {
+              "price": 207.676,
+              "size": 1.943
+            },
+            {
+              "price": 207.648,
+              "size": 140.512
+            },
+            {
+              "price": 207.623,
+              "size": 57.649
+            },
+            {
+              "price": 207.564,
+              "size": 140.512
+            },
+            {
+              "price": 207.48,
+              "size": 140.609
+            },
+            {
+              "price": 207.448,
+              "size": 211.508
+            },
+            {
+              "price": 207.439,
+              "size": 96.127
+            },
+            {
+              "price": 207.437,
+              "size": 193.473
+            },
+            {
+              "price": 207.432,
+              "size": 16.24
+            },
+            {
+              "price": 207.396,
+              "size": 140.666
+            },
+            {
+              "price": 207.312,
+              "size": 141.133
+            },
+            {
+              "price": 207.301,
+              "size": 96.127
+            },
+            {
+              "price": 207.228,
+              "size": 141.133
+            },
+            {
+              "price": 207.221,
+              "size": 57.374
+            },
+            {
+              "price": 207.188,
+              "size": 211.483
+            },
+            {
+              "price": 207.144,
+              "size": 141.254
+            },
+            {
+              "price": 207.095,
+              "size": 960.931
+            },
+            {
+              "price": 207.061,
+              "size": 370.05
+            }
+          ],
+          "asks": [
+            {
+              "price": 208.132,
+              "size": 0.481
+            },
+            {
+              "price": 208.161,
+              "size": 0.35
+            },
+            {
+              "price": 208.168,
+              "size": 5.149
+            },
+            {
+              "price": 208.185,
+              "size": 29.772
+            },
+            {
+              "price": 208.19,
+              "size": 2.519
+            },
+            {
+              "price": 208.195,
+              "size": 88.362
+            },
+            {
+              "price": 208.2,
+              "size": 29.772
+            },
+            {
+              "price": 208.212,
+              "size": 39.697
+            },
+            {
+              "price": 208.216,
+              "size": 29.772
+            },
+            {
+              "price": 208.231,
+              "size": 29.772
+            },
+            {
+              "price": 208.257,
+              "size": 82.983
+            },
+            {
+              "price": 208.27,
+              "size": 0.84
+            },
+            {
+              "price": 208.275,
+              "size": 39.697
+            },
+            {
+              "price": 208.279,
+              "size": 18.65
+            },
+            {
+              "price": 208.284,
+              "size": 1.849
+            },
+            {
+              "price": 208.314,
+              "size": 3.698
+            },
+            {
+              "price": 208.339,
+              "size": 4.799
+            },
+            {
+              "price": 208.345,
+              "size": 5.547
+            },
+            {
+              "price": 208.361,
+              "size": 339.275
+            },
+            {
+              "price": 208.377,
+              "size": 96.127
+            },
+            {
+              "price": 208.378,
+              "size": 339.275
+            },
+            {
+              "price": 208.388,
+              "size": 7.397
+            },
+            {
+              "price": 208.393,
+              "size": 16.807
+            },
+            {
+              "price": 208.397,
+              "size": 37.806
+            },
+            {
+              "price": 208.404,
+              "size": 144.13
+            },
+            {
+              "price": 208.433,
+              "size": 9.084
+            },
+            {
+              "price": 208.443,
+              "size": 57.649
+            },
+            {
+              "price": 208.488,
+              "size": 144.13
+            },
+            {
+              "price": 208.51,
+              "size": 339.275
+            },
+            {
+              "price": 208.531,
+              "size": 339.275
+            },
+            {
+              "price": 208.557,
+              "size": 10.924
+            },
+            {
+              "price": 208.572,
+              "size": 144.13
+            },
+            {
+              "price": 208.594,
+              "size": 96.127
+            },
+            {
+              "price": 208.606,
+              "size": 2.037
+            },
+            {
+              "price": 208.633,
+              "size": 36.983
+            },
+            {
+              "price": 208.656,
+              "size": 144.13
+            },
+            {
+              "price": 208.683,
+              "size": 193.473
+            },
+            {
+              "price": 208.712,
+              "size": 1.943
+            },
+            {
+              "price": 208.713,
+              "size": 192.22
+            },
+            {
+              "price": 208.74,
+              "size": 144.073
+            },
+            {
+              "price": 208.816,
+              "size": 96.127
+            },
+            {
+              "price": 208.824,
+              "size": 143.285
+            },
+            {
+              "price": 208.838,
+              "size": 16.25
+            },
+            {
+              "price": 208.853,
+              "size": 960.931
+            },
+            {
+              "price": 208.908,
+              "size": 143.285
+            },
+            {
+              "price": 208.951,
+              "size": 192.188
+            },
+            {
+              "price": 208.992,
+              "size": 143.285
+            },
+            {
+              "price": 209.03,
+              "size": 96.127
+            },
+            {
+              "price": 209.04,
+              "size": 960.931
+            },
+            {
+              "price": 209.076,
+              "size": 143.285
+            }
+          ],
+          "endpoint": "GET /api/v1/orderBookOrders"
+        },
+        {
+          "venue": "Extended",
+          "request_ms": 1783945402532,
+          "receive_ms": 1783945402841,
+          "source_ts_ms": null,
+          "bids": [
+            {
+              "price": 208.1,
+              "size": 92.23
+            },
+            {
+              "price": 208.08,
+              "size": 112.93
+            },
+            {
+              "price": 208.03,
+              "size": 0.5
+            },
+            {
+              "price": 208,
+              "size": 26.98
+            },
+            {
+              "price": 207.97,
+              "size": 96.54
+            },
+            {
+              "price": 207.94,
+              "size": 5.06
+            },
+            {
+              "price": 207.89,
+              "size": 21.62
+            },
+            {
+              "price": 207.88,
+              "size": 7.56
+            },
+            {
+              "price": 207.77,
+              "size": 14.41
+            },
+            {
+              "price": 207.72,
+              "size": 0.5
+            },
+            {
+              "price": 207.68,
+              "size": 21.62
+            },
+            {
+              "price": 207.49,
+              "size": 21.62
+            },
+            {
+              "price": 207.45,
+              "size": 22.67
+            },
+            {
+              "price": 207.4,
+              "size": 14.41
+            },
+            {
+              "price": 207.28,
+              "size": 21.62
+            },
+            {
+              "price": 207.07,
+              "size": 21.62
+            },
+            {
+              "price": 206.86,
+              "size": 21.62
+            },
+            {
+              "price": 206.77,
+              "size": 14.41
+            },
+            {
+              "price": 206.65,
+              "size": 21.62
+            },
+            {
+              "price": 206.46,
+              "size": 21.62
+            },
+            {
+              "price": 206.4,
+              "size": 14.41
+            },
+            {
+              "price": 206.24,
+              "size": 21.62
+            },
+            {
+              "price": 205.93,
+              "size": 14.41
+            },
+            {
+              "price": 205.56,
+              "size": 14.41
+            },
+            {
+              "price": 205.19,
+              "size": 14.41
+            },
+            {
+              "price": 204.82,
+              "size": 14.41
+            },
+            {
+              "price": 204.45,
+              "size": 14.41
+            },
+            {
+              "price": 204.03,
+              "size": 113.36
+            },
+            {
+              "price": 203.97,
+              "size": 14.41
+            },
+            {
+              "price": 203.6,
+              "size": 14.41
+            },
+            {
+              "price": 203.22,
+              "size": 14.41
+            },
+            {
+              "price": 191.3,
+              "size": 52.8
+            },
+            {
+              "price": 0.01,
+              "size": 900
+            }
+          ],
+          "asks": [
+            {
+              "price": 208.13,
+              "size": 0.5
+            },
+            {
+              "price": 208.2,
+              "size": 76.8
+            },
+            {
+              "price": 208.21,
+              "size": 7.35
+            },
+            {
+              "price": 208.22,
+              "size": 9.56
+            },
+            {
+              "price": 208.25,
+              "size": 105.58
+            },
+            {
+              "price": 208.27,
+              "size": 95.04
+            },
+            {
+              "price": 208.3,
+              "size": 32.05
+            },
+            {
+              "price": 208.37,
+              "size": 7.31
+            },
+            {
+              "price": 208.38,
+              "size": 19.21
+            },
+            {
+              "price": 208.41,
+              "size": 21.62
+            },
+            {
+              "price": 208.7,
+              "size": 36.03
+            },
+            {
+              "price": 208.82,
+              "size": 21.98
+            },
+            {
+              "price": 208.91,
+              "size": 21.62
+            },
+            {
+              "price": 209.02,
+              "size": 14.41
+            },
+            {
+              "price": 209.12,
+              "size": 21.62
+            },
+            {
+              "price": 209.23,
+              "size": 14.41
+            },
+            {
+              "price": 209.49,
+              "size": 21.62
+            },
+            {
+              "price": 209.55,
+              "size": 14.41
+            },
+            {
+              "price": 209.7,
+              "size": 21.62
+            },
+            {
+              "price": 209.76,
+              "size": 14.41
+            },
+            {
+              "price": 209.89,
+              "size": 21.61
+            },
+            {
+              "price": 210.08,
+              "size": 14.41
+            },
+            {
+              "price": 210.1,
+              "size": 21.62
+            },
+            {
+              "price": 210.31,
+              "size": 21.62
+            },
+            {
+              "price": 210.35,
+              "size": 14.41
+            },
+            {
+              "price": 210.67,
+              "size": 14.41
+            },
+            {
+              "price": 210.99,
+              "size": 14.41
+            },
+            {
+              "price": 211.32,
+              "size": 14.41
+            },
+            {
+              "price": 211.64,
+              "size": 14.41
+            },
+            {
+              "price": 211.96,
+              "size": 14.41
+            },
+            {
+              "price": 211.99,
+              "size": 109.26
+            },
+            {
+              "price": 212.28,
+              "size": 14.41
+            },
+            {
+              "price": 212.8,
+              "size": 14.41
+            },
+            {
+              "price": 213.12,
+              "size": 14.41
+            },
+            {
+              "price": 220,
+              "size": 15
+            },
+            {
+              "price": 231,
+              "size": 10
+            }
+          ],
+          "endpoint": "GET /api/v1/info/markets/{market}/orderbook"
+        },
+        {
+          "venue": "Helix/Injective",
+          "request_ms": 1783945407875,
+          "receive_ms": 1783945408645,
+          "source_ts_ms": null,
+          "sequence": 471277,
+          "bids": [
+            {
+              "price": 207.76,
+              "size": 244.971,
+              "level_ts_ms": 1783945387774
+            },
+            {
+              "price": 207.61,
+              "size": 234.511,
+              "level_ts_ms": 1783945262012
+            },
+            {
+              "price": 206.95,
+              "size": 30.559,
+              "level_ts_ms": 1783945251024
+            }
+          ],
+          "asks": [
+            {
+              "price": 208.35,
+              "size": 12.212,
+              "level_ts_ms": 1783945406032
+            },
+            {
+              "price": 208.59,
+              "size": 244.971,
+              "level_ts_ms": 1783945387774
+            },
+            {
+              "price": 208.75,
+              "size": 234.511,
+              "level_ts_ms": 1783945262012
+            },
+            {
+              "price": 209.46,
+              "size": 30.546,
+              "level_ts_ms": 1783945005047
+            }
+          ],
+          "endpoint": "IndexerGrpcDerivativesApi.fetchOrderbookV2"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "books": [
+        {
+          "venue": "Hyperliquid xyz",
+          "request_ms": 1783945408645,
+          "receive_ms": 1783945408719,
+          "source_ts_ms": 1783945407535,
+          "bids": [
+            {
+              "price": 403.83,
+              "size": 0.332
+            },
+            {
+              "price": 403.79,
+              "size": 1.238
+            },
+            {
+              "price": 403.78,
+              "size": 47.487
+            },
+            {
+              "price": 403.77,
+              "size": 1.238
+            },
+            {
+              "price": 403.76,
+              "size": 1.238
+            },
+            {
+              "price": 403.75,
+              "size": 12.735
+            },
+            {
+              "price": 403.72,
+              "size": 1.237
+            },
+            {
+              "price": 403.71,
+              "size": 21.316
+            },
+            {
+              "price": 403.7,
+              "size": 10.709
+            },
+            {
+              "price": 403.69,
+              "size": 1.237
+            },
+            {
+              "price": 403.68,
+              "size": 26.77
+            },
+            {
+              "price": 403.67,
+              "size": 3.682
+            },
+            {
+              "price": 403.66,
+              "size": 1.779
+            },
+            {
+              "price": 403.65,
+              "size": 86.698
+            },
+            {
+              "price": 403.64,
+              "size": 206.239
+            },
+            {
+              "price": 403.63,
+              "size": 9.244
+            },
+            {
+              "price": 403.62,
+              "size": 0.541
+            },
+            {
+              "price": 403.61,
+              "size": 4.845
+            },
+            {
+              "price": 403.6,
+              "size": 16.399
+            },
+            {
+              "price": 403.59,
+              "size": 20.78
+            }
+          ],
+          "asks": [
+            {
+              "price": 403.84,
+              "size": 2.651
+            },
+            {
+              "price": 403.86,
+              "size": 1.238
+            },
+            {
+              "price": 403.87,
+              "size": 1.272
+            },
+            {
+              "price": 403.88,
+              "size": 0.542
+            },
+            {
+              "price": 403.89,
+              "size": 1.238
+            },
+            {
+              "price": 403.9,
+              "size": 50.283
+            },
+            {
+              "price": 403.92,
+              "size": 3.682
+            },
+            {
+              "price": 403.93,
+              "size": 9.773
+            },
+            {
+              "price": 403.94,
+              "size": 0.542
+            },
+            {
+              "price": 403.96,
+              "size": 8.697
+            },
+            {
+              "price": 403.97,
+              "size": 3.682
+            },
+            {
+              "price": 403.98,
+              "size": 1.035
+            },
+            {
+              "price": 403.99,
+              "size": 50.743
+            },
+            {
+              "price": 404,
+              "size": 0.542
+            },
+            {
+              "price": 404.01,
+              "size": 23.522
+            },
+            {
+              "price": 404.02,
+              "size": 1.37
+            },
+            {
+              "price": 404.03,
+              "size": 0.12
+            },
+            {
+              "price": 404.04,
+              "size": 30.972
+            },
+            {
+              "price": 404.05,
+              "size": 0.653
+            },
+            {
+              "price": 404.06,
+              "size": 4.104
+            }
+          ],
+          "endpoint": "POST /info type=l2Book"
+        },
+        {
+          "venue": "GRVT",
+          "request_ms": 1783945419272,
+          "receive_ms": 1783945419513,
+          "source_ts_ms": 1783945417400,
+          "source_ts_ns": "1783945417400000000",
+          "bids": [
+            {
+              "price": 403.93,
+              "size": 0.03
+            },
+            {
+              "price": 403.91,
+              "size": 0.7
+            },
+            {
+              "price": 403.9,
+              "size": 0.04
+            },
+            {
+              "price": 403.87,
+              "size": 0.23
+            },
+            {
+              "price": 403.82,
+              "size": 6.04
+            },
+            {
+              "price": 403.79,
+              "size": 2.53
+            },
+            {
+              "price": 403.74,
+              "size": 16.89
+            },
+            {
+              "price": 403.69,
+              "size": 31.96
+            },
+            {
+              "price": 403.66,
+              "size": 18.58
+            },
+            {
+              "price": 403.63,
+              "size": 29.51
+            },
+            {
+              "price": 403.56,
+              "size": 67.22
+            },
+            {
+              "price": 403.52,
+              "size": 12.65
+            },
+            {
+              "price": 403.5,
+              "size": 30.46
+            },
+            {
+              "price": 403.48,
+              "size": 0.04
+            },
+            {
+              "price": 403.46,
+              "size": 12.65
+            },
+            {
+              "price": 403.45,
+              "size": 11.9
+            },
+            {
+              "price": 403.39,
+              "size": 30.95
+            },
+            {
+              "price": 403.38,
+              "size": 84.92
+            },
+            {
+              "price": 403.37,
+              "size": 37.19
+            },
+            {
+              "price": 403.35,
+              "size": 0.03
+            },
+            {
+              "price": 403.32,
+              "size": 34.53
+            },
+            {
+              "price": 403.25,
+              "size": 49.35
+            },
+            {
+              "price": 403.2,
+              "size": 18.65
+            },
+            {
+              "price": 403.13,
+              "size": 77.27
+            },
+            {
+              "price": 403.05,
+              "size": 107.35
+            },
+            {
+              "price": 402.98,
+              "size": 75.81
+            },
+            {
+              "price": 402.91,
+              "size": 54.56
+            },
+            {
+              "price": 402.86,
+              "size": 12.07
+            },
+            {
+              "price": 402.85,
+              "size": 0.04
+            },
+            {
+              "price": 402.82,
+              "size": 74.48
+            },
+            {
+              "price": 402.81,
+              "size": 12.48
+            },
+            {
+              "price": 402.76,
+              "size": 10.35
+            },
+            {
+              "price": 402.13,
+              "size": 0.05
+            },
+            {
+              "price": 401.88,
+              "size": 3.16
+            },
+            {
+              "price": 401.64,
+              "size": 0.07
+            },
+            {
+              "price": 398.19,
+              "size": 6.13
+            },
+            {
+              "price": 397.17,
+              "size": 0.05
+            },
+            {
+              "price": 391.75,
+              "size": 0.43
+            },
+            {
+              "price": 390.18,
+              "size": 0.31
+            },
+            {
+              "price": 390,
+              "size": 0.59
+            },
+            {
+              "price": 387.27,
+              "size": 0.5
+            },
+            {
+              "price": 387,
+              "size": 0.75
+            },
+            {
+              "price": 381.96,
+              "size": 0.5
+            },
+            {
+              "price": 380,
+              "size": 3.14
+            },
+            {
+              "price": 375.62,
+              "size": 0.5
+            },
+            {
+              "price": 355.22,
+              "size": 2
+            },
+            {
+              "price": 340,
+              "size": 1
+            }
+          ],
+          "asks": [
+            {
+              "price": 403.94,
+              "size": 0.49
+            },
+            {
+              "price": 404.02,
+              "size": 1.64
+            },
+            {
+              "price": 404.07,
+              "size": 0.46
+            },
+            {
+              "price": 404.12,
+              "size": 0.41
+            },
+            {
+              "price": 404.17,
+              "size": 14.19
+            },
+            {
+              "price": 404.19,
+              "size": 49.51
+            },
+            {
+              "price": 404.22,
+              "size": 11.05
+            },
+            {
+              "price": 404.24,
+              "size": 12.65
+            },
+            {
+              "price": 404.28,
+              "size": 16.4
+            },
+            {
+              "price": 404.35,
+              "size": 65.93
+            },
+            {
+              "price": 404.4,
+              "size": 7.74
+            },
+            {
+              "price": 404.46,
+              "size": 24.96
+            },
+            {
+              "price": 404.49,
+              "size": 37.09
+            },
+            {
+              "price": 404.51,
+              "size": 20.74
+            },
+            {
+              "price": 404.53,
+              "size": 12.65
+            },
+            {
+              "price": 404.57,
+              "size": 29.12
+            },
+            {
+              "price": 404.6,
+              "size": 12.65
+            },
+            {
+              "price": 404.65,
+              "size": 108.73
+            },
+            {
+              "price": 404.7,
+              "size": 9.04
+            },
+            {
+              "price": 404.78,
+              "size": 86.19
+            },
+            {
+              "price": 404.83,
+              "size": 20.24
+            },
+            {
+              "price": 404.9,
+              "size": 47.71
+            },
+            {
+              "price": 404.95,
+              "size": 14.81
+            },
+            {
+              "price": 404.96,
+              "size": 74.09
+            },
+            {
+              "price": 405.01,
+              "size": 15.19
+            },
+            {
+              "price": 405.07,
+              "size": 64.09
+            },
+            {
+              "price": 405.15,
+              "size": 104.97
+            },
+            {
+              "price": 405.42,
+              "size": 0.04
+            },
+            {
+              "price": 406.18,
+              "size": 0.07
+            },
+            {
+              "price": 406.21,
+              "size": 3.16
+            },
+            {
+              "price": 407.17,
+              "size": 0.02
+            },
+            {
+              "price": 407.41,
+              "size": 0.02
+            },
+            {
+              "price": 409.9,
+              "size": 0.05
+            },
+            {
+              "price": 410.23,
+              "size": 6.13
+            },
+            {
+              "price": 416.07,
+              "size": 0.43
+            },
+            {
+              "price": 421.38,
+              "size": 0.5
+            },
+            {
+              "price": 426.12,
+              "size": 0.5
+            },
+            {
+              "price": 432.44,
+              "size": 0.5
+            },
+            {
+              "price": 440,
+              "size": 1.63
+            },
+            {
+              "price": 10000000,
+              "size": 0.1
+            }
+          ],
+          "endpoint": "POST /full/v1/book"
+        },
+        {
+          "venue": "Lighter",
+          "request_ms": 1783945408646,
+          "receive_ms": 1783945408889,
+          "source_ts_ms": null,
+          "bids": [
+            {
+              "price": 403.73,
+              "size": 12.2
+            },
+            {
+              "price": 403.64,
+              "size": 65.1731
+            },
+            {
+              "price": 403.63,
+              "size": 1.9668
+            },
+            {
+              "price": 403.58,
+              "size": 1.7437
+            },
+            {
+              "price": 403.57,
+              "size": 11.3288
+            },
+            {
+              "price": 403.55,
+              "size": 0.9176
+            },
+            {
+              "price": 403.55,
+              "size": 11.3288
+            },
+            {
+              "price": 403.51,
+              "size": 0.5212
+            },
+            {
+              "price": 403.49,
+              "size": 11.3288
+            },
+            {
+              "price": 403.48,
+              "size": 0.4648
+            },
+            {
+              "price": 403.48,
+              "size": 25.3848
+            },
+            {
+              "price": 403.47,
+              "size": 1.8591
+            },
+            {
+              "price": 403.47,
+              "size": 1.3943
+            },
+            {
+              "price": 403.46,
+              "size": 68.4014
+            },
+            {
+              "price": 403.43,
+              "size": 7.0928
+            },
+            {
+              "price": 403.41,
+              "size": 49.5098
+            },
+            {
+              "price": 403.38,
+              "size": 15.9126
+            },
+            {
+              "price": 403.34,
+              "size": 9.62
+            },
+            {
+              "price": 403.32,
+              "size": 132.1703
+            },
+            {
+              "price": 403.3,
+              "size": 29.6985
+            },
+            {
+              "price": 403.3,
+              "size": 15.1051
+            },
+            {
+              "price": 403.29,
+              "size": 132.1703
+            },
+            {
+              "price": 403.29,
+              "size": 1.3835
+            },
+            {
+              "price": 403.2,
+              "size": 6.9244
+            },
+            {
+              "price": 403.18,
+              "size": 132.1703
+            },
+            {
+              "price": 403.17,
+              "size": 3.4633
+            },
+            {
+              "price": 403.16,
+              "size": 108.896
+            },
+            {
+              "price": 403.07,
+              "size": 92.5049
+            },
+            {
+              "price": 403.05,
+              "size": 99.3197
+            },
+            {
+              "price": 403.05,
+              "size": 9.2955
+            },
+            {
+              "price": 403.05,
+              "size": 108.9648
+            },
+            {
+              "price": 403.02,
+              "size": 132.1703
+            },
+            {
+              "price": 403.01,
+              "size": 0.8282
+            },
+            {
+              "price": 402.9,
+              "size": 92.5623
+            },
+            {
+              "price": 402.86,
+              "size": 49.5098
+            },
+            {
+              "price": 402.73,
+              "size": 92.6002
+            },
+            {
+              "price": 402.65,
+              "size": 190.6884
+            },
+            {
+              "price": 402.57,
+              "size": 3.6354
+            },
+            {
+              "price": 402.56,
+              "size": 92.6244
+            },
+            {
+              "price": 402.56,
+              "size": 12.685
+            },
+            {
+              "price": 402.49,
+              "size": 1.3239
+            },
+            {
+              "price": 402.46,
+              "size": 49.498
+            },
+            {
+              "price": 402.44,
+              "size": 495.0185
+            },
+            {
+              "price": 402.39,
+              "size": 92.6655
+            },
+            {
+              "price": 402.25,
+              "size": 99.3197
+            },
+            {
+              "price": 402.23,
+              "size": 4.1174
+            },
+            {
+              "price": 402.22,
+              "size": 92.7093
+            },
+            {
+              "price": 402.19,
+              "size": 495.0185
+            },
+            {
+              "price": 402.06,
+              "size": 49.498
+            },
+            {
+              "price": 402.05,
+              "size": 92.7494
+            }
+          ],
+          "asks": [
+            {
+              "price": 403.8,
+              "size": 0.4693
+            },
+            {
+              "price": 403.84,
+              "size": 6.1907
+            },
+            {
+              "price": 403.94,
+              "size": 11.3288
+            },
+            {
+              "price": 403.94,
+              "size": 15.1051
+            },
+            {
+              "price": 403.94,
+              "size": 8.474
+            },
+            {
+              "price": 403.97,
+              "size": 1.9668
+            },
+            {
+              "price": 403.99,
+              "size": 11.3288
+            },
+            {
+              "price": 404.04,
+              "size": 11.3288
+            },
+            {
+              "price": 404.04,
+              "size": 35.0398
+            },
+            {
+              "price": 404.09,
+              "size": 0.9187
+            },
+            {
+              "price": 404.14,
+              "size": 15.1051
+            },
+            {
+              "price": 404.14,
+              "size": 1.378
+            },
+            {
+              "price": 404.16,
+              "size": 68.3929
+            },
+            {
+              "price": 404.2,
+              "size": 1.8523
+            },
+            {
+              "price": 404.22,
+              "size": 9.6
+            },
+            {
+              "price": 404.29,
+              "size": 7.0936
+            },
+            {
+              "price": 404.31,
+              "size": 49.5098
+            },
+            {
+              "price": 404.35,
+              "size": 132.1703
+            },
+            {
+              "price": 404.36,
+              "size": 132.1703
+            },
+            {
+              "price": 404.49,
+              "size": 3.4622
+            },
+            {
+              "price": 404.52,
+              "size": 49.5098
+            },
+            {
+              "price": 404.63,
+              "size": 132.1703
+            },
+            {
+              "price": 404.63,
+              "size": 29.6985
+            },
+            {
+              "price": 404.64,
+              "size": 6.9244
+            },
+            {
+              "price": 404.73,
+              "size": 9.1866
+            },
+            {
+              "price": 404.77,
+              "size": 99.0361
+            },
+            {
+              "price": 404.77,
+              "size": 132.1703
+            },
+            {
+              "price": 404.94,
+              "size": 99.0361
+            },
+            {
+              "price": 404.96,
+              "size": 49.5098
+            },
+            {
+              "price": 405.11,
+              "size": 98.9034
+            },
+            {
+              "price": 405.28,
+              "size": 98.9034
+            },
+            {
+              "price": 405.31,
+              "size": 3.6354
+            },
+            {
+              "price": 405.45,
+              "size": 98.9034
+            },
+            {
+              "price": 405.46,
+              "size": 99.3197
+            },
+            {
+              "price": 405.46,
+              "size": 49.5098
+            },
+            {
+              "price": 405.49,
+              "size": 12.6864
+            },
+            {
+              "price": 405.5,
+              "size": 495.0185
+            },
+            {
+              "price": 405.62,
+              "size": 98.7847
+            },
+            {
+              "price": 405.75,
+              "size": 13.7799
+            },
+            {
+              "price": 405.76,
+              "size": 49.5098
+            },
+            {
+              "price": 405.79,
+              "size": 98.7847
+            },
+            {
+              "price": 405.83,
+              "size": 495.0185
+            },
+            {
+              "price": 405.96,
+              "size": 98.7847
+            },
+            {
+              "price": 406.09,
+              "size": 46.5
+            },
+            {
+              "price": 406.13,
+              "size": 99.0252
+            },
+            {
+              "price": 406.16,
+              "size": 495.0185
+            },
+            {
+              "price": 406.27,
+              "size": 99.3197
+            },
+            {
+              "price": 406.3,
+              "size": 98.979
+            },
+            {
+              "price": 406.52,
+              "size": 495.0185
+            },
+            {
+              "price": 406.74,
+              "size": 495.0185
+            }
+          ],
+          "endpoint": "GET /api/v1/orderBookOrders"
+        },
+        {
+          "venue": "Extended",
+          "request_ms": 1783945408646,
+          "receive_ms": 1783945408862,
+          "source_ts_ms": null,
+          "bids": [
+            {
+              "price": 403.5,
+              "size": 7.69
+            },
+            {
+              "price": 403.49,
+              "size": 34.24
+            },
+            {
+              "price": 403.47,
+              "size": 7.33
+            },
+            {
+              "price": 403.37,
+              "size": 27.62
+            },
+            {
+              "price": 403.23,
+              "size": 2.52
+            },
+            {
+              "price": 403.22,
+              "size": 7.42
+            },
+            {
+              "price": 402.99,
+              "size": 12.66
+            },
+            {
+              "price": 402.95,
+              "size": 3.6
+            },
+            {
+              "price": 402.79,
+              "size": 7.42
+            },
+            {
+              "price": 402.41,
+              "size": 12.66
+            },
+            {
+              "price": 402.18,
+              "size": 7.42
+            },
+            {
+              "price": 402.04,
+              "size": 12.66
+            },
+            {
+              "price": 402.02,
+              "size": 10.78
+            },
+            {
+              "price": 401.67,
+              "size": 12.66
+            },
+            {
+              "price": 401.49,
+              "size": 7.42
+            },
+            {
+              "price": 401.3,
+              "size": 12.66
+            },
+            {
+              "price": 400.97,
+              "size": 12.66
+            },
+            {
+              "price": 400.88,
+              "size": 7.42
+            },
+            {
+              "price": 400.59,
+              "size": 12.66
+            },
+            {
+              "price": 400.27,
+              "size": 7.42
+            },
+            {
+              "price": 400.22,
+              "size": 12.66
+            },
+            {
+              "price": 399.86,
+              "size": 12.66
+            },
+            {
+              "price": 399.52,
+              "size": 12.66
+            },
+            {
+              "price": 399.39,
+              "size": 7.42
+            },
+            {
+              "price": 398.78,
+              "size": 7.42
+            },
+            {
+              "price": 398.1,
+              "size": 7.42
+            },
+            {
+              "price": 397.49,
+              "size": 7.42
+            },
+            {
+              "price": 396.88,
+              "size": 7.42
+            },
+            {
+              "price": 396.27,
+              "size": 7.43
+            },
+            {
+              "price": 395.66,
+              "size": 7.43
+            },
+            {
+              "price": 395,
+              "size": 7.43
+            },
+            {
+              "price": 394.39,
+              "size": 7.43
+            },
+            {
+              "price": 393.65,
+              "size": 54.93
+            },
+            {
+              "price": 323.59,
+              "size": 0.15
+            },
+            {
+              "price": 0.01,
+              "size": 900
+            }
+          ],
+          "asks": [
+            {
+              "price": 403.62,
+              "size": 41.92
+            },
+            {
+              "price": 403.67,
+              "size": 7.33
+            },
+            {
+              "price": 403.69,
+              "size": 0.36
+            },
+            {
+              "price": 403.77,
+              "size": 0.72
+            },
+            {
+              "price": 403.83,
+              "size": 2.46
+            },
+            {
+              "price": 403.9,
+              "size": 2.47
+            },
+            {
+              "price": 403.94,
+              "size": 26.9
+            },
+            {
+              "price": 404.14,
+              "size": 0.67
+            },
+            {
+              "price": 404.23,
+              "size": 12.66
+            },
+            {
+              "price": 404.37,
+              "size": 3.56
+            },
+            {
+              "price": 404.45,
+              "size": 7.43
+            },
+            {
+              "price": 404.59,
+              "size": 12.66
+            },
+            {
+              "price": 405.12,
+              "size": 7.42
+            },
+            {
+              "price": 405.18,
+              "size": 11.02
+            },
+            {
+              "price": 405.26,
+              "size": 12.66
+            },
+            {
+              "price": 405.44,
+              "size": 10.82
+            },
+            {
+              "price": 405.63,
+              "size": 12.66
+            },
+            {
+              "price": 405.79,
+              "size": 7.42
+            },
+            {
+              "price": 406,
+              "size": 12.66
+            },
+            {
+              "price": 406.4,
+              "size": 7.42
+            },
+            {
+              "price": 406.49,
+              "size": 12.66
+            },
+            {
+              "price": 406.87,
+              "size": 12.66
+            },
+            {
+              "price": 407.01,
+              "size": 7.42
+            },
+            {
+              "price": 407.24,
+              "size": 12.66
+            },
+            {
+              "price": 407.57,
+              "size": 12.66
+            },
+            {
+              "price": 407.75,
+              "size": 7.42
+            },
+            {
+              "price": 407.94,
+              "size": 12.66
+            },
+            {
+              "price": 408.36,
+              "size": 7.42
+            },
+            {
+              "price": 408.97,
+              "size": 7.42
+            },
+            {
+              "price": 409.65,
+              "size": 7.42
+            },
+            {
+              "price": 410.26,
+              "size": 7.42
+            },
+            {
+              "price": 410.87,
+              "size": 7.42
+            },
+            {
+              "price": 411.48,
+              "size": 7.42
+            },
+            {
+              "price": 412.09,
+              "size": 7.42
+            },
+            {
+              "price": 412.73,
+              "size": 7.43
+            },
+            {
+              "price": 414.14,
+              "size": 53.45
+            }
+          ],
+          "endpoint": "GET /api/v1/info/markets/{market}/orderbook"
+        },
+        {
+          "venue": "Helix/Injective",
+          "request_ms": 1783945408647,
+          "receive_ms": 1783945419513,
+          "source_ts_ms": null,
+          "sequence": 407857,
+          "bids": [
+            {
+              "price": 403.44,
+              "size": 126.281,
+              "level_ts_ms": 1783945387188
+            },
+            {
+              "price": 403.01,
+              "size": 124.118,
+              "level_ts_ms": 1783945262667
+            },
+            {
+              "price": 401.5,
+              "size": 13.6,
+              "level_ts_ms": 1783945333693
+            },
+            {
+              "price": 0.01,
+              "size": 26000,
+              "level_ts_ms": 1779622447284
+            }
+          ],
+          "asks": [
+            {
+              "price": 404.25,
+              "size": 126.281,
+              "level_ts_ms": 1783945387188
+            },
+            {
+              "price": 405.16,
+              "size": 124.118,
+              "level_ts_ms": 1783945262667
+            },
+            {
+              "price": 407.76,
+              "size": 13.6,
+              "level_ts_ms": 1783945333693
+            },
+            {
+              "price": 1000000,
+              "size": 0.001,
+              "level_ts_ms": 1779622359484
+            },
+            {
+              "price": 10000000,
+              "size": 0.001,
+              "level_ts_ms": 1779622374325
+            },
+            {
+              "price": 1000000000,
+              "size": 0.001,
+              "level_ts_ms": 1779622392307
+            }
+          ],
+          "endpoint": "IndexerGrpcDerivativesApi.fetchOrderbookV2"
+        }
+      ]
+    }
+  ]
+}
+

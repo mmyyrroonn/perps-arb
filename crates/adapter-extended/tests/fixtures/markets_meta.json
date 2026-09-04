@@ -1,0 +1,143 @@
+{
+  "status": "OK",
+  "data": [
+    {
+      "name": "NVDA_24_5-USD",
+      "type": "PERPETUAL",
+      "assetName": "NVDA_24_5",
+      "assetPrecision": 2,
+      "collateralAssetName": "USD",
+      "collateralAssetPrecision": 6,
+      "active": true,
+      "status": "ACTIVE",
+      "isRfq": false,
+      "tradingConfig": {
+        "minOrderSize": "0.1",
+        "minOrderSizeChange": "0.01",
+        "minPriceChange": "0.01"
+      }
+    },
+    {
+      "name": "TSLA_24_5-USD",
+      "type": "PERPETUAL",
+      "assetName": "TSLA_24_5",
+      "assetPrecision": 2,
+      "collateralAssetName": "USD",
+      "collateralAssetPrecision": 6,
+      "active": true,
+      "status": "ACTIVE",
+      "isRfq": false,
+      "tradingConfig": {
+        "minOrderSize": "0.1",
+        "minOrderSizeChange": "0.01",
+        "minPriceChange": "0.01"
+      }
+    },
+    {
+      "name": "MSFT_24_5-USD",
+      "type": "PERPETUAL",
+      "assetName": "MSFT_24_5",
+      "assetPrecision": 3,
+      "collateralAssetName": "USD",
+      "collateralAssetPrecision": 6,
+      "active": true,
+      "status": "ACTIVE",
+      "isRfq": false,
+      "tradingConfig": {
+        "minOrderSize": "0.01",
+        "minOrderSizeChange": "0.001",
+        "minPriceChange": "0.01"
+      }
+    },
+    {
+      "name": "MU_24_5-USD",
+      "type": "PERPETUAL",
+      "assetName": "MU_24_5",
+      "assetPrecision": 3,
+      "collateralAssetName": "USD",
+      "collateralAssetPrecision": 6,
+      "active": true,
+      "status": "ACTIVE",
+      "isRfq": false,
+      "tradingConfig": {
+        "minOrderSize": "0.01",
+        "minOrderSizeChange": "0.001",
+        "minPriceChange": "0.01"
+      }
+    },
+    {
+      "name": "SNDK_24_5-USD",
+      "type": "PERPETUAL",
+      "assetName": "SNDK_24_5",
+      "assetPrecision": 3,
+      "collateralAssetName": "USD",
+      "collateralAssetPrecision": 6,
+      "active": true,
+      "status": "ACTIVE",
+      "isRfq": false,
+      "tradingConfig": {
+        "minOrderSize": "0.01",
+        "minOrderSizeChange": "0.001",
+        "minPriceChange": "0.01"
+      }
+    },
+    {
+      "name": "CRCL_24_5-USD",
+      "type": "PERPETUAL",
+      "assetName": "CRCL_24_5",
+      "assetPrecision": 2,
+      "collateralAssetName": "USD",
+      "collateralAssetPrecision": 6,
+      "active": true,
+      "status": "ACTIVE",
+      "isRfq": false,
+      "tradingConfig": {
+        "minOrderSize": "0.1",
+        "minOrderSizeChange": "0.01",
+        "minPriceChange": "0.001"
+      }
+    },
+    {
+      "name": "BTCSPOT-USD",
+      "type": "SPOT",
+      "assetName": "BTC",
+      "active": true,
+      "status": "ACTIVE",
+      "isRfq": false,
+      "tradingConfig": {
+        "minOrderSize": "0.001",
+        "minOrderSizeChange": "0.001",
+        "minPriceChange": "0.1"
+      },
+      "collateralAssetName": "USD"
+    },
+    {
+      "name": "RFQONLY-USD",
+      "type": "PERPETUAL",
+      "assetName": "RFQONLY",
+      "active": true,
+      "status": "ACTIVE",
+      "isRfq": true,
+      "tradingConfig": {
+        "minOrderSize": "1",
+        "minOrderSizeChange": "1",
+        "minPriceChange": "0.01"
+      },
+      "collateralAssetName": "USD"
+    },
+    {
+      "name": "GONE_24_5-USD",
+      "type": "PERPETUAL",
+      "assetName": "GONE_24_5",
+      "active": false,
+      "status": "DELISTED",
+      "isRfq": false,
+      "tradingConfig": {
+        "minOrderSize": "1",
+        "minOrderSizeChange": "1",
+        "minPriceChange": "0.01"
+      },
+      "collateralAssetName": "USD"
+    }
+  ]
+}

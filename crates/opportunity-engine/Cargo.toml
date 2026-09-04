@@ -1,0 +1,26 @@
+[package]
+name = "opportunity-engine"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+core-domain = { path = "../core-domain" }
+instrument-registry = { path = "../instrument-registry" }
+reference-fx = { path = "../reference-fx" }
+storage = { path = "../storage" }
+simulation = { path = "../simulation" }
+risk = { path = "../risk" }
+venue-api = { path = "../venue-api" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+rust_decimal = { workspace = true }
+chrono = { workspace = true }
+
+[dev-dependencies]
+rust_decimal_macros = { workspace = true }
+tempfile = { workspace = true }
+
+[lints]
+workspace = true

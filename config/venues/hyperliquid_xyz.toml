@@ -1,0 +1,28 @@
+venue_code = "hyperliquid_xyz"
+display_name = "Hyperliquid xyz"
+product_submarket = "HIP-3 xyz"
+rest_base_url = "https://api.hyperliquid.xyz/info"
+ws_url = "wss://api.hyperliquid.xyz/ws"
+sequence_mode = "full_snapshot_no_sequence"
+collateral = "USDC"
+notes = "l2Book full snapshot per block; no traditional sequence; growthMode equity fees 0.3/0.9bp"
+
+# --- V8 public-feed contract (normative target; RED tests assert these) ---
+# Official: multiplex l2Book on one session; application ping {"method":"ping"};
+# server idle close 60s; backoff reset after 10 healthy seconds.
+# V7 defect: one WS per symbol (6/10 connections) and no application ping.
+v8_ws_url = "wss://api.hyperliquid.xyz/ws"
+v8_stream = "l2Book"
+v8_multiplex = true
+v8_core_ticker_subscriptions = 6
+v8_application_ping = '{"method":"ping"}'
+v8_server_idle_close_seconds = 60
+v8_ping_interval_seconds = 25
+v8_healthy_backoff_reset_seconds = 10
+v8_auth = "none_public_l2Book"
+v8_limits_ws_connections_per_ip = 10
+v8_limits_new_connections_per_min = 30
+v8_limits_subscriptions = 1000
+v8_limits_client_messages_per_min = 2000
+v8_limits_rest_weight_per_min = 1200
+v8_limits_l2book_rest_weight = 2

@@ -1,0 +1,48 @@
+# M0 reference FX — ADR 0001.
+# Live primary: Kraken Spot WebSocket v2 public ticker BBO (bid/ask, no auth).
+# Never permanently invent USDT/USDC = 1. Mid is forbidden for conversion.
+# Above 250ms source age or 50ms pair receive skew => Unpriced (fail closed).
+
+config_version = "m0-2026-07-20-kraken-ws-v2"
+provider_version = "kraken-spot-ws-v2-ticker-bbo"
+
+max_source_age_ms = 250
+max_pair_receive_skew_ms = 50
+
+# Permanent unit-stable assumption is forbidden for M0 stables.
+allow_unit_stablecoin_assumption = false
+
+[primary]
+name = "kraken_spot_ws_v2"
+base_url = "wss://ws.kraken.com/v2"
+# Live transport and schema are declared exactly in [kraken_live].
+ticker_path_template = ""
+verified_at_utc = "2026-07-20"
+
+[[primary.pairs]]
+fx_pair = "USDTUSD"
+product_id = "USDT/USD"
+
+[[primary.pairs]]
+fx_pair = "USDCUSD"
+product_id = "USDC/USD"
+
+# Exact Kraken live policy consumed by the supervised runtime.
+[kraken_live]
+provider = "kraken-spot-ws-v2-ticker-bbo"
+endpoint = "wss://ws.kraken.com/v2"
+channel = "ticker"
+event_trigger = "bbo"
+symbols = ["USDT/USD", "USDC/USD"]
+max_source_age_ms = 250
+max_pair_receive_skew_ms = 50
+reconnect_initial_backoff_ms = 100
+reconnect_max_backoff_ms = 5000
+read_timeout_ms = 30000
+
+# Frankfurter / ECB daily is retained only as legacy fiat metadata; never for stablecoin pricing.
+[fallback]
+name = "frankfurter"
+base_url = "https://api.frankfurter.dev"
+enabled_for_stablecoins = false
+notes = "ECB daily fiat reference only; not a substitute for live USDT/USDC bid-ask"

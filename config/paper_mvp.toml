@@ -1,0 +1,60 @@
+model_version = "ws-trusted-continuity-v2-fx"
+stablecoin_usd_mode = "parity"
+fee_version = "fees-2026-07-22"
+latency_model_version = "public-l2-fixed-v1"
+# Calibrated from the first public paper sample: one-leg recovery losses were
+# 1.9-4.5 bps at the 10k decision size. Keep the 5 bps floor until a longer
+# run provides a fresh tail estimate.
+latency_failure_reserve_bps = "5"
+max_hold_ms = 30000
+
+[venues.hyperliquid_xyz]
+taker_fee_bps = "0.9"
+latency_ms = 50
+funding_interval_ms = 3600000
+
+[venues.lighter_standard]
+taker_fee_bps = "0"
+latency_ms = 300
+funding_interval_ms = 3600000
+
+[venues.grvt]
+taker_fee_bps = "4.5"
+latency_ms = 50
+funding_interval_ms = 28800000
+
+[gates]
+# Source age and pair skew are retained as rollup diagnostics; WS continuity is the book eligibility gate.
+hyperliquid_source_age_ms = 1500
+fast_source_age_ms = 500
+hyperliquid_pair_skew_ms = 750
+grvt_lighter_skew_ms = 250
+# FX quote age is retained as a diagnostic threshold; eligibility requires trusted WS continuity.
+fx_freshness_ms = 5000
+strict_feed_trust = true
+
+[reference]
+mode = "zero"
+sample_interval_ms = 1000
+bootstrap_samples = 60
+full_transition_samples = 600
+rolling_window_ms = 14400000
+max_move_bps_per_minute = "1.0"
+
+[clock]
+ntp_hosts = ["time.cloudflare.com", "time.google.com", "time.windows.com"]
+source_timeout_ms = 2000
+refresh_interval_ms = 60000
+healthy_ttl_ms = 180000
+min_consensus_sources = 2
+max_offset_disagreement_ms = 50
+max_round_trip_ms = 500
+max_uncertainty_ms = 100
+max_anchor_drift_ms = 100
+max_oscillator_drift_ppm = 100
+future_tolerance_ms = 10
+[capacities]
+usd_1k = "1000"
+usd_5k = "5000"
+usd_10k = "10000"
+usd_20k = "20000"

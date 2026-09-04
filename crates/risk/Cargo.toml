@@ -1,0 +1,19 @@
+[package]
+name = "risk"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+core-domain = { path = "../core-domain" }
+venue-api = { path = "../venue-api" }
+serde = { workspace = true }
+thiserror = { workspace = true }
+rust_decimal = { workspace = true }
+blake3 = { workspace = true }
+
+[dev-dependencies]
+rust_decimal_macros = { workspace = true }
+
+[lints]
+workspace = true

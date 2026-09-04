@@ -1,0 +1,629 @@
+# Instrument registry - exact ticker only.
+# The app-monitor M0 universe is a strict six-ticker subset; generic entries remain available.
+# GOOG and GOOGL are distinct forever (not on M0 pair matrix, but shipped for share-class rules).
+# Listings with require_runtime_discover=true use placeholder symbols/sizes until discovery confirms.
+# Source hints: fixtures/2026-07-13/equity_market_map, venue_discovery_map, clob_ticker_overlap.
+
+# ---------------------------------------------------------------------------
+# Canonical instruments
+# ---------------------------------------------------------------------------
+
+[[instruments]]
+canonical_id = "equity:US:NVDA"
+canonical_ticker = "NVDA"
+issuer_or_underlier = "NVDA"
+share_class = "common"
+instrument_type = "equity_perp"
+
+[[instruments]]
+canonical_id = "equity:US:TSLA"
+canonical_ticker = "TSLA"
+issuer_or_underlier = "TSLA"
+share_class = "common"
+instrument_type = "equity_perp"
+
+[[instruments]]
+canonical_id = "equity:US:MSFT"
+canonical_ticker = "MSFT"
+issuer_or_underlier = "MSFT"
+share_class = "common"
+instrument_type = "equity_perp"
+
+[[instruments]]
+canonical_id = "equity:US:HOOD"
+canonical_ticker = "HOOD"
+issuer_or_underlier = "HOOD"
+share_class = "common"
+instrument_type = "equity_perp"
+
+[[instruments]]
+canonical_id = "equity:US:MU"
+canonical_ticker = "MU"
+issuer_or_underlier = "MU"
+share_class = "common"
+instrument_type = "equity_perp"
+
+[[instruments]]
+canonical_id = "equity:US:SNDK"
+canonical_ticker = "SNDK"
+issuer_or_underlier = "SNDK"
+share_class = "common"
+instrument_type = "equity_perp"
+
+[[instruments]]
+canonical_id = "equity:US:CRCL"
+canonical_ticker = "CRCL"
+issuer_or_underlier = "CRCL"
+share_class = "common"
+instrument_type = "equity_perp"
+
+[[instruments]]
+canonical_id = "equity:US:GOOG"
+canonical_ticker = "GOOG"
+issuer_or_underlier = "GOOG"
+share_class = "class_c_no_vote"
+instrument_type = "equity_perp"
+
+[[instruments]]
+canonical_id = "equity:US:GOOGL"
+canonical_ticker = "GOOGL"
+issuer_or_underlier = "GOOGL"
+share_class = "class_a_voting"
+instrument_type = "equity_perp"
+
+# ---------------------------------------------------------------------------
+# Venue listings - 6 M0 tickers x 4 venues, plus generic non-M0 entries
+# Hyperliquid symbols use xyz:TICKER. Runtime-discovered listings retain the
+# latest public native symbol snapshot and must still be re-confirmed at startup.
+# ---------------------------------------------------------------------------
+
+# ---- NVDA ----
+
+[[listings]]
+canonical_ticker = "NVDA"
+venue = "hyperliquid_xyz"
+venue_symbol = "xyz:NVDA"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "hip3_builder"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = false
+source_verified_at_utc = "2026-07-13T09:59:57Z"
+
+[[listings]]
+canonical_ticker = "NVDA"
+venue = "lighter_standard"
+venue_symbol = "PLACEHOLDER:NVDA"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "continuous_pyth_lazer"
+oracle_provider = "pyth_lazer"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "NVDA"
+venue = "grvt"
+venue_symbol = "PLACEHOLDER:NVDA"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDT"
+collateral_asset = "USDT"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_tradfi_index_when_closed"
+oracle_provider = "grvt_tradfi"
+funding_interval = "8h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "NVDA"
+venue = "extended_direct"
+venue_symbol = "PLACEHOLDER:NVDA_USD_24_5"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USD"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "extended_tradfi"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+# ---- TSLA ----
+
+[[listings]]
+canonical_ticker = "TSLA"
+venue = "hyperliquid_xyz"
+venue_symbol = "xyz:TSLA"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "hip3_builder"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = false
+source_verified_at_utc = "2026-07-13T09:59:57Z"
+
+[[listings]]
+canonical_ticker = "TSLA"
+venue = "lighter_standard"
+venue_symbol = "PLACEHOLDER:TSLA"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "continuous_pyth_lazer"
+oracle_provider = "pyth_lazer"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "TSLA"
+venue = "grvt"
+venue_symbol = "PLACEHOLDER:TSLA"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDT"
+collateral_asset = "USDT"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_tradfi_index_when_closed"
+oracle_provider = "grvt_tradfi"
+funding_interval = "8h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "TSLA"
+venue = "extended_direct"
+venue_symbol = "PLACEHOLDER:TSLA_USD_24_5"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USD"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "extended_tradfi"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+# ---- MSFT (generic registry entry; outside app-monitor M0) ----
+
+[[listings]]
+canonical_ticker = "MSFT"
+venue = "hyperliquid_xyz"
+venue_symbol = "xyz:MSFT"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "hip3_builder"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = false
+source_verified_at_utc = "2026-07-13T09:59:57Z"
+
+[[listings]]
+canonical_ticker = "MSFT"
+venue = "lighter_standard"
+venue_symbol = "PLACEHOLDER:MSFT"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "continuous_pyth_lazer"
+oracle_provider = "pyth_lazer"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "MSFT"
+venue = "grvt"
+venue_symbol = "PLACEHOLDER:MSFT"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDT"
+collateral_asset = "USDT"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_tradfi_index_when_closed"
+oracle_provider = "grvt_tradfi"
+funding_interval = "8h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "MSFT"
+venue = "extended_direct"
+venue_symbol = "PLACEHOLDER:MSFT_USD_24_5"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USD"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "extended_tradfi"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+# ---- HOOD ----
+
+[[listings]]
+canonical_ticker = "HOOD"
+venue = "hyperliquid_xyz"
+venue_symbol = "xyz:HOOD"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "hip3_builder"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = false
+source_verified_at_utc = "2026-07-19T05:38:57Z"
+
+[[listings]]
+canonical_ticker = "HOOD"
+venue = "lighter_standard"
+venue_symbol = "108"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.001"
+lot_size = "0.001"
+min_notional = "10"
+trading_hours = "continuous_pyth_lazer"
+oracle_provider = "pyth_lazer"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+source_verified_at_utc = "2026-07-19T05:38:57Z"
+
+[[listings]]
+canonical_ticker = "HOOD"
+venue = "grvt"
+venue_symbol = "HOOD_USDT_Perp"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDT"
+collateral_asset = "USDT"
+tick_size = "0.01"
+lot_size = "0.01"
+min_notional = "5"
+trading_hours = "24/7_tradfi_index_when_closed"
+oracle_provider = "grvt_tradfi"
+funding_interval = "8h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+source_verified_at_utc = "2026-07-19T05:38:57Z"
+
+[[listings]]
+canonical_ticker = "HOOD"
+venue = "extended_direct"
+venue_symbol = "PLACEHOLDER:HOOD_USD_24_5"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USD"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "extended_tradfi"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+# ---- MU ----
+
+[[listings]]
+canonical_ticker = "MU"
+venue = "hyperliquid_xyz"
+venue_symbol = "xyz:MU"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "hip3_builder"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = false
+source_verified_at_utc = "2026-07-13T09:59:57Z"
+
+[[listings]]
+canonical_ticker = "MU"
+venue = "lighter_standard"
+venue_symbol = "PLACEHOLDER:MU"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "continuous_pyth_lazer"
+oracle_provider = "pyth_lazer"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "MU"
+venue = "grvt"
+venue_symbol = "PLACEHOLDER:MU"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDT"
+collateral_asset = "USDT"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_tradfi_index_when_closed"
+oracle_provider = "grvt_tradfi"
+funding_interval = "8h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "MU"
+venue = "extended_direct"
+venue_symbol = "PLACEHOLDER:MU_USD_24_5"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USD"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "extended_tradfi"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+# ---- SNDK (in overlap matrix; not in equity_market_map mid sample → discover) ----
+
+[[listings]]
+canonical_ticker = "SNDK"
+venue = "hyperliquid_xyz"
+venue_symbol = "xyz:SNDK"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "hip3_builder"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "SNDK"
+venue = "lighter_standard"
+venue_symbol = "PLACEHOLDER:SNDK"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "continuous_pyth_lazer"
+oracle_provider = "pyth_lazer"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "SNDK"
+venue = "grvt"
+venue_symbol = "PLACEHOLDER:SNDK"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDT"
+collateral_asset = "USDT"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_tradfi_index_when_closed"
+oracle_provider = "grvt_tradfi"
+funding_interval = "8h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "SNDK"
+venue = "extended_direct"
+venue_symbol = "PLACEHOLDER:SNDK_USD_24_5"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USD"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "extended_tradfi"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+# ---- CRCL ----
+
+[[listings]]
+canonical_ticker = "CRCL"
+venue = "hyperliquid_xyz"
+venue_symbol = "xyz:CRCL"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "hip3_builder"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = false
+source_verified_at_utc = "2026-07-13T09:59:57Z"
+
+[[listings]]
+canonical_ticker = "CRCL"
+venue = "lighter_standard"
+venue_symbol = "PLACEHOLDER:CRCL"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "continuous_pyth_lazer"
+oracle_provider = "pyth_lazer"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "CRCL"
+venue = "grvt"
+venue_symbol = "PLACEHOLDER:CRCL"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USDT"
+collateral_asset = "USDT"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_tradfi_index_when_closed"
+oracle_provider = "grvt_tradfi"
+funding_interval = "8h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+[[listings]]
+canonical_ticker = "CRCL"
+venue = "extended_direct"
+venue_symbol = "PLACEHOLDER:CRCL_USD_24_5"
+listed = true
+instrument_type = "equity_perp"
+share_class = "common"
+contract_multiplier = "1"
+quote_asset = "USD"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "extended_tradfi"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = true
+
+# ---- GOOGL (fixture HL only; not M0 pair ticker) ----
+
+[[listings]]
+canonical_ticker = "GOOGL"
+venue = "hyperliquid_xyz"
+venue_symbol = "xyz:GOOGL"
+listed = true
+instrument_type = "equity_perp"
+share_class = "class_a_voting"
+contract_multiplier = "1"
+quote_asset = "USDC"
+collateral_asset = "USDC"
+tick_size = "0.01"
+lot_size = "0.001"
+trading_hours = "24/7_subject_to_oracle"
+oracle_provider = "hip3_builder"
+funding_interval = "1h"
+corporate_action_policy = "exact_ticker_no_auto_merge"
+require_runtime_discover = false
+source_verified_at_utc = "2026-07-13T09:59:57Z"
+
+# GOOG: no M0 venue listing shipped (demonstrates missing-leg Unsupported when paired).

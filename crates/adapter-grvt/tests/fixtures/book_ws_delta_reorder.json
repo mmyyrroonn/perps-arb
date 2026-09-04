@@ -1,0 +1,15 @@
+{
+  "stream": "v1.book.d",
+  "selector": "NVDA_USDT_Perp@50",
+  "sequence_number": "0",
+  "feed": {
+    "event_time": "1720870000023000000",
+    "instrument": "NVDA_USDT_Perp",
+    "bids": [
+      { "price": "208.38", "size": "1.0", "num_orders": 1 }
+    ],
+    "asks": [
+      { "price": "208.43", "size": "1.0", "num_orders": 1 }
+    ]
+  }
+}

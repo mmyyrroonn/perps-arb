@@ -1,0 +1,233 @@
+{
+  "verified_at_utc": "2026-07-13T12:23:38Z",
+  "scope": "exact ticker 的美国上市股票/ADR/ETF；排除商品、指数、篮子、私募映射；GOOG/GOOGL不自动合并；Helix active清单取自InjectiveLabs/injective-lists，L2用官方fetchOrderbookV2验收",
+  "venue_counts": {
+    "Hyperliquid xyz": 55,
+    "GRVT": 66,
+    "Lighter": 47,
+    "Extended": 19,
+    "Paradex": 10,
+    "Orderly": 3,
+    "Aster": 84,
+    "Helix/Injective": 110
+  },
+  "rows": [
+    {
+      "venue_a": "Hyperliquid xyz",
+      "venue_b": "GRVT",
+      "overlap_count": 43,
+      "tickers": "AAPL|AMAT|AMD|AMZN|ARM|ASML|AVGO|BABA|BE|COIN|CRCL|CRWV|DELL|EWJ|EWT|EWY|EWZ|GOOGL|HOOD|IBM|INTC|LITE|LLY|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|ORCL|PLTR|QCOM|RKLB|SNDK|TSLA|TSM|URNM|USAR|WDC|XLE",
+      "classification": "核心可测",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Hyperliquid xyz",
+      "venue_b": "Lighter",
+      "overlap_count": 37,
+      "tickers": "AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|BB|BE|COIN|CRCL|CRWV|DELL|EWY|GME|GOOGL|HOOD|IBM|INTC|LITE|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|ORCL|PLTR|QCOM|RKLB|SNDK|STRC|TSLA|TSM",
+      "classification": "核心可测",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Hyperliquid xyz",
+      "venue_b": "Extended",
+      "overlap_count": 18,
+      "tickers": "AAPL|AMD|AMZN|BABA|COIN|CRCL|EWY|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA",
+      "classification": "核心可测",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Hyperliquid xyz",
+      "venue_b": "Paradex",
+      "overlap_count": 10,
+      "tickers": "CRCL|EWY|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK",
+      "classification": "已上线但低活跃",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Hyperliquid xyz",
+      "venue_b": "Orderly",
+      "overlap_count": 3,
+      "tickers": "GOOGL|NVDA|TSLA",
+      "classification": "小交集",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Hyperliquid xyz",
+      "venue_b": "Helix/Injective",
+      "overlap_count": 36,
+      "tickers": "AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|BX|COIN|COST|CRCL|DELL|DKNG|GME|GOOGL|HIMS|HOOD|INTC|LLY|META|MRVL|MSFT|MSTR|MU|NFLX|NOW|NVDA|ORCL|PLTR|QCOM|RIVN|RKLB|SNDK|STRC|TSLA|TSM",
+      "classification": "active市场已证实；L2待逐ticker验收",
+      "notes": "Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。"
+    },
+    {
+      "venue_a": "GRVT",
+      "venue_b": "Lighter",
+      "overlap_count": 39,
+      "tickers": "AAOI|AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|BE|COIN|CRCL|CRWV|DELL|EWY|GOOGL|HOOD|IBM|INTC|IWM|LITE|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|ORCL|PLTR|QCOM|QQQ|RKLB|SNDK|SOXL|SPY|TSLA|TSM",
+      "classification": "核心可测",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "GRVT",
+      "venue_b": "Extended",
+      "overlap_count": 18,
+      "tickers": "AAPL|AMD|AMZN|BABA|COIN|CRCL|EWY|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA",
+      "classification": "核心可测",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "GRVT",
+      "venue_b": "Paradex",
+      "overlap_count": 10,
+      "tickers": "CRCL|EWY|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK",
+      "classification": "已上线但低活跃",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "GRVT",
+      "venue_b": "Orderly",
+      "overlap_count": 3,
+      "tickers": "GOOGL|NVDA|TSLA",
+      "classification": "小交集",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "GRVT",
+      "venue_b": "Helix/Injective",
+      "overlap_count": 36,
+      "tickers": "AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|COIN|CRCL|CRM|CRWD|DELL|DIS|GOOGL|HOOD|INTC|JPM|LLY|META|MRVL|MSFT|MSTR|MU|NOW|NVDA|NVO|ORCL|PLTR|QCOM|RKLB|SNDK|TSLA|TSM|UBER|V|WMT",
+      "classification": "active市场已证实；L2待逐ticker验收",
+      "notes": "Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。"
+    },
+    {
+      "venue_a": "Lighter",
+      "venue_b": "Extended",
+      "overlap_count": 18,
+      "tickers": "AAPL|AMD|AMZN|BABA|COIN|CRCL|EWY|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA",
+      "classification": "核心可测",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Lighter",
+      "venue_b": "Paradex",
+      "overlap_count": 10,
+      "tickers": "CRCL|EWY|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK",
+      "classification": "已上线但低活跃",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Lighter",
+      "venue_b": "Orderly",
+      "overlap_count": 3,
+      "tickers": "GOOGL|NVDA|TSLA",
+      "classification": "小交集",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Lighter",
+      "venue_b": "Helix/Injective",
+      "overlap_count": 29,
+      "tickers": "AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|COIN|CRCL|DELL|GME|GOOGL|HOOD|INTC|META|MRVL|MSFT|MSTR|MU|NOW|NVDA|ORCL|PLTR|QCOM|RKLB|SNDK|STRC|TSLA|TSM",
+      "classification": "active市场已证实；L2待逐ticker验收",
+      "notes": "Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。"
+    },
+    {
+      "venue_a": "Extended",
+      "venue_b": "Paradex",
+      "overlap_count": 8,
+      "tickers": "CRCL|EWY|INTC|META|MSFT|MSTR|MU|SNDK",
+      "classification": "已上线但低活跃",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Extended",
+      "venue_b": "Orderly",
+      "overlap_count": 2,
+      "tickers": "NVDA|TSLA",
+      "classification": "小交集",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Extended",
+      "venue_b": "Helix/Injective",
+      "overlap_count": 17,
+      "tickers": "AAPL|AMD|AMZN|BABA|COIN|CRCL|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA",
+      "classification": "active市场已证实；L2待逐ticker验收",
+      "notes": "Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。"
+    },
+    {
+      "venue_a": "Paradex",
+      "venue_b": "Orderly",
+      "overlap_count": 1,
+      "tickers": "GOOGL",
+      "classification": "已上线但低活跃",
+      "notes": "仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除"
+    },
+    {
+      "venue_a": "Paradex",
+      "venue_b": "Helix/Injective",
+      "overlap_count": 9,
+      "tickers": "CRCL|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK",
+      "classification": "已上线但低活跃",
+      "notes": "Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。"
+    },
+    {
+      "venue_a": "Orderly",
+      "venue_b": "Helix/Injective",
+      "overlap_count": 3,
+      "tickers": "GOOGL|NVDA|TSLA",
+      "classification": "小交集",
+      "notes": "Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。"
+    },
+    {
+      "venue_a": "Hyperliquid xyz",
+      "venue_b": "Aster",
+      "overlap_count": 53,
+      "tickers": "AAPL|AMAT|AMD|AMZN|ARM|ASML|AVGO|BABA|BE|BX|COIN|COST|CRCL|CRWV|DELL|DKNG|EBAY|EWJ|EWT|EWY|EWZ|GME|GOOGL|HIMS|HOOD|IBM|INTC|LITE|LLY|META|MRVL|MSFT|MSTR|MU|NBIS|NFLX|NOK|NOW|NVDA|ORCL|PLTR|QCOM|RIVN|RKLB|SNDK|STRC|TSLA|TSM|URNM|USAR|WDC|XLE|ZM",
+      "classification": "单列高费",
+      "notes": "Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批"
+    },
+    {
+      "venue_a": "GRVT",
+      "venue_b": "Aster",
+      "overlap_count": 64,
+      "tickers": "AAOI|AAPL|AMAT|AMD|AMZN|ARM|ASML|ASTS|AVGO|BABA|BE|COHR|COIN|CRCL|CRM|CRWD|CRWV|CSCO|DELL|DIS|EWJ|EWT|EWY|EWZ|FLNC|GOOGL|HD|HOOD|IBM|INTC|IREN|IWM|JPM|LITE|LLY|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|NVO|ONDS|ORCL|PLTR|QCOM|QQQ|RKLB|SNDK|SOXL|SPY|TSLA|TSM|UBER|URNM|USAR|UVXY|V|WDC|WMT|XLE",
+      "classification": "单列高费",
+      "notes": "Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批"
+    },
+    {
+      "venue_a": "Lighter",
+      "venue_b": "Aster",
+      "overlap_count": 42,
+      "tickers": "AAOI|AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|BE|BMNR|COIN|CRCL|CRWV|DELL|EWY|GME|GOOGL|HOOD|IBM|INTC|IWM|LITE|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|ORCL|PLTR|QCOM|QQQ|RKLB|SNDK|SOXL|SPY|STRC|TSLA|TSM",
+      "classification": "单列高费",
+      "notes": "Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批"
+    },
+    {
+      "venue_a": "Extended",
+      "venue_b": "Aster",
+      "overlap_count": 18,
+      "tickers": "AAPL|AMD|AMZN|BABA|COIN|CRCL|EWY|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA",
+      "classification": "单列高费",
+      "notes": "Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批"
+    },
+    {
+      "venue_a": "Paradex",
+      "venue_b": "Aster",
+      "overlap_count": 10,
+      "tickers": "CRCL|EWY|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK",
+      "classification": "单列高费",
+      "notes": "Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批"
+    },
+    {
+      "venue_a": "Orderly",
+      "venue_b": "Aster",
+      "overlap_count": 3,
+      "tickers": "GOOGL|NVDA|TSLA",
+      "classification": "单列高费",
+      "notes": "Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批"
+    }
+  ]
+}
+

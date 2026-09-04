@@ -1,0 +1,28 @@
+# Fee baselines from fixtures/2026-07-13 (hft_venue_fee_latency_matrix).
+# Runtime discovery may refresh live fees; conflicts fail closed at the venue.
+
+fee_version = "fixture-2026-07-13"
+
+[[venues]]
+venue = "hyperliquid_xyz"
+maker_bps = "0.3"
+taker_bps = "0.9"
+notes = "tier0 1.5/4.5bp × HIP3 scale2 × growth0.1; direct builder code 0"
+
+[[venues]]
+venue = "grvt"
+maker_bps = "-0.01"
+taker_bps = "4.5"
+notes = "L1 perps maker -0.0001%/taker 0.045%"
+
+[[venues]]
+venue = "lighter_standard"
+maker_bps = "0"
+taker_bps = "0"
+notes = "Standard 0/0; sim injects maker/cancel 200ms, taker 300ms"
+
+[[venues]]
+venue = "extended_direct"
+maker_bps = "0"
+taker_bps = "2.5"
+notes = "flat maker0/taker0.025%; direct route builderFee=0"

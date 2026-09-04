@@ -1,0 +1,64 @@
+# Rust
+target/
+**/*.rs.bk
+*.profraw
+*.profdata
+/lcov.info
+/coverage-summary.txt
+
+# Runtime outputs
+/data/
+/reports/
+logs/
+/tmp/
+*.log
+*.log.*
+*.out
+*.err
+*.stdout
+*.stderr
+/artifacts/
+
+# Local runtime databases and event captures; golden test fixtures stay versioned.
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.raw
+*.jsonl
+!/fixtures/**/*.db
+!/fixtures/**/*.sqlite
+!/fixtures/**/*.sqlite3
+!/fixtures/**/*.raw
+!/fixtures/**/*.jsonl
+
+# Local execution records and retired tooling, not the maintained codebase.
+/docs/acceptance/
+/docs/reviews/
+/docs/superpowers/plans/
+/scripts/archive/
+
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+/secrets/
+*.key
+*.pem
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Superpowers SDD scratch
+.superpowers/
+.worktrees/
+worktrees/
+.claude/
+.codex/
+*.tmp
+*.bak

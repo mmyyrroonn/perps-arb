@@ -1,0 +1,35 @@
+# Structural simulation policy (v5/v6).
+# Any change to these fields enters structural_simulation_policy_hash and
+# therefore DataCohortId / structural_config_version. Changes terminate the
+# old DataCohort, calibration cycle, and opportunity root.
+
+# Fixed roundtrip horizon: exit decision at entry_monotonic + horizon.
+simulation_horizon_ms = 5_000
+
+# First strict as-of state after exit decision time within this window.
+exit_lookup_tolerance_ms = 1_000
+
+# First N CalibrationEligible intents (by sample_order) form the calibration set.
+# Production must be 100_000 (v6). Tests may override via CalibrationConfig.
+calibration_sample_size = 100_000
+
+fill_model_version = "taker_taker_l2_v1"
+failure_scenario_set_version = "m0_v1"
+recovery_policy_version = "force_flat_v1"
+price_protection_rules = "none_v1"
+seed_derivation_version = "sample_id_blake3_v1"
+cost_observation_formula_version = "v5_unique_cost_observation"
+
+# Venue latency model versions (structural).
+[venue_latency_model_versions]
+hyperliquid_xyz = "hl_latency_v1"
+lighter_standard = "lighter_latency_v1"
+grvt = "grvt_latency_v1"
+extended_direct = "extended_latency_v1"
+
+# Default injected taker ack / platform delays used by delayed_matched (ms).
+[venue_taker_latency_ms]
+hyperliquid_xyz = 50
+lighter_standard = 300
+grvt = 50
+extended_direct = 50

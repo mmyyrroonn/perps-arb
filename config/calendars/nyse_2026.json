@@ -1,0 +1,33 @@
+{
+  "calendar_version": "nyse_2026_v1",
+  "year": 2026,
+  "timezone": "America/New_York",
+  "source_url": "https://www.nyse.com/markets/hours-calendars",
+  "source_press_url": "https://ir.theice.com/press/news-details/2024/NYSE-Group-Announces-2025-2026-and-2027-Holiday-and-Early-Closings-Calendar/default.aspx",
+  "generated_at_utc": "2026-07-16T00:00:00Z",
+  "verified_at_utc": "2026-07-16",
+  "regular_close_et": "16:00",
+  "early_close_et": "13:00",
+  "pre_market_start_et": "04:00",
+  "regular_open_et": "09:30",
+  "post_market_end_et": "20:00",
+  "notes": "Official NYSE full-day holidays and 1:00 p.m. ET early closes for 2026. Half-day post-market starts at actual official close.",
+  "holidays": [
+    { "date": "2026-01-01", "name": "New Year's Day" },
+    { "date": "2026-01-19", "name": "Martin Luther King, Jr. Day" },
+    { "date": "2026-02-16", "name": "Washington's Birthday" },
+    { "date": "2026-04-03", "name": "Good Friday" },
+    { "date": "2026-05-25", "name": "Memorial Day" },
+    { "date": "2026-06-19", "name": "Juneteenth National Independence Day" },
+    { "date": "2026-07-03", "name": "Independence Day (Observed)" },
+    { "date": "2026-09-07", "name": "Labor Day" },
+    { "date": "2026-11-26", "name": "Thanksgiving Day" },
+    { "date": "2026-12-25", "name": "Christmas Day" }
+  ],
+  "early_closes": [
+    { "date": "2026-11-27", "name": "Day after Thanksgiving", "close_et": "13:00" },
+    { "date": "2026-12-24", "name": "Christmas Eve", "close_et": "13:00" }
+  ],
+  "content_hash_algo": "blake3",
+  "content_hash": "cfe7c5e1e066ae91173f5cbbe5b596685a6a9600e6c42b30f975552a58488a56"
+}

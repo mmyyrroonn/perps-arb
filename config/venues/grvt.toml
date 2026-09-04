@@ -1,0 +1,25 @@
+venue_code = "grvt"
+display_name = "GRVT"
+product_submarket = "TradFi Perpetuals"
+rest_base_url = "https://market-data.grvt.io/full/v1"
+# V8 normative public market-data endpoint (full stream encoding).
+ws_url = "wss://market-data.grvt.io/ws/full"
+sequence_mode = "snapshot_delta_single"
+collateral = "USDT"
+notes = "ORDERBOOK+RFQ; v1.book.d instrument@50; event_time ns; snapshot seq=0 deltas +1"
+
+# --- V8 public-feed contract (normative target; RED tests assert these) ---
+# Official: wss://market-data.grvt.io/ws/full + JSON-RPC v1.book.d + instrument@50
+# Per-stream docs are authoritative over legacy overview examples.
+# Reject: v1.book.s@50, three-part @50-10-10, ack for another selector, JSON-RPC errors.
+v8_ws_url = "wss://market-data.grvt.io/ws/full"
+v8_ws_path = "/ws/full"
+v8_book_stream = "v1.book.d"
+v8_selector_format = "{instrument}@{rate_ms}"
+v8_selector_rate_ms = 50
+v8_selector_example = "NVDA_USDT_Perp@50"
+v8_continuity = "prev_sequence_number_and_sequence_number"
+v8_auth = "none_public_market_data"
+v8_limits_concurrent_streams = 150
+v8_limits_subscriptions_per_min = 300
+v8_book_d_rates_ms = [50, 100, 500, 1000]

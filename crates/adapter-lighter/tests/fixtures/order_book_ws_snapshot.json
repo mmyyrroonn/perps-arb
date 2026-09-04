@@ -1,0 +1,22 @@
+{
+  "channel": "order_book:110",
+  "last_updated_at": 1720870000123000,
+  "offset": 1000,
+  "order_book": {
+    "code": 0,
+    "asks": [
+      { "price": "208.42", "size": "10.0" },
+      { "price": "208.45", "size": "15.25" }
+    ],
+    "bids": [
+      { "price": "208.39", "size": "12.5" },
+      { "price": "208.35", "size": "20.1" }
+    ],
+    "offset": 1000,
+    "nonce": 100,
+    "last_updated_at": 1720870000123000,
+    "begin_nonce": 90
+  },
+  "timestamp": 1720870000123,
+  "type": "update/order_book"
+}

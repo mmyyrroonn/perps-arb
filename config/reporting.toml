@@ -1,0 +1,24 @@
+# Daily reporting policy (M0).
+# Report-date boundaries use Asia/Shanghai; market sessions use America/New_York
+# with the versioned NYSE calendar under config/calendars/.
+
+config_version = "m0-2026-07-16"
+report_timezone = "Asia/Shanghai"
+session_timezone = "America/New_York"
+nyse_calendar_path = "config/calendars/nyse_2026.json"
+
+# Output under reports/<YYYY-MM-DD>/ (Shanghai date).
+output_root = "reports"
+summary_filename = "summary.md"
+opportunities_filename = "opportunities.csv"
+venue_health_filename = "venue_health.csv"
+simulation_filename = "simulation.json"
+run_manifest_filename = "run_manifest.json"
+cross_boundary_chains_filename = "cross_boundary_chains.json"
+
+# M0: Candidate For Paper only when all M1 gates pass (normally false on fixtures).
+allow_candidate_for_paper = true
+require_m1_gates_for_candidate = true
+
+# Chinese Markdown section language tag (content is zh-CN).
+summary_locale = "zh-CN"

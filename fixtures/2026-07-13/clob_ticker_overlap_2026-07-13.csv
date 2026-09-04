@@ -1,0 +1,29 @@
+venue_a,venue_b,overlap_count,tickers,classification,notes
+Hyperliquid xyz,GRVT,43,AAPL|AMAT|AMD|AMZN|ARM|ASML|AVGO|BABA|BE|COIN|CRCL|CRWV|DELL|EWJ|EWT|EWY|EWZ|GOOGL|HOOD|IBM|INTC|LITE|LLY|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|ORCL|PLTR|QCOM|RKLB|SNDK|TSLA|TSM|URNM|USAR|WDC|XLE,核心可测,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Hyperliquid xyz,Lighter,37,AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|BB|BE|COIN|CRCL|CRWV|DELL|EWY|GME|GOOGL|HOOD|IBM|INTC|LITE|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|ORCL|PLTR|QCOM|RKLB|SNDK|STRC|TSLA|TSM,核心可测,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Hyperliquid xyz,Extended,18,AAPL|AMD|AMZN|BABA|COIN|CRCL|EWY|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA,核心可测,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Hyperliquid xyz,Paradex,10,CRCL|EWY|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK,已上线但低活跃,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Hyperliquid xyz,Orderly,3,GOOGL|NVDA|TSLA,小交集,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Hyperliquid xyz,Helix/Injective,36,AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|BX|COIN|COST|CRCL|DELL|DKNG|GME|GOOGL|HIMS|HOOD|INTC|LLY|META|MRVL|MSFT|MSTR|MU|NFLX|NOW|NVDA|ORCL|PLTR|QCOM|RIVN|RKLB|SNDK|STRC|TSLA|TSM,active市场已证实；L2待逐ticker验收,Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。
+GRVT,Lighter,39,AAOI|AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|BE|COIN|CRCL|CRWV|DELL|EWY|GOOGL|HOOD|IBM|INTC|IWM|LITE|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|ORCL|PLTR|QCOM|QQQ|RKLB|SNDK|SOXL|SPY|TSLA|TSM,核心可测,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+GRVT,Extended,18,AAPL|AMD|AMZN|BABA|COIN|CRCL|EWY|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA,核心可测,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+GRVT,Paradex,10,CRCL|EWY|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK,已上线但低活跃,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+GRVT,Orderly,3,GOOGL|NVDA|TSLA,小交集,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+GRVT,Helix/Injective,36,AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|COIN|CRCL|CRM|CRWD|DELL|DIS|GOOGL|HOOD|INTC|JPM|LLY|META|MRVL|MSFT|MSTR|MU|NOW|NVDA|NVO|ORCL|PLTR|QCOM|RKLB|SNDK|TSLA|TSM|UBER|V|WMT,active市场已证实；L2待逐ticker验收,Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。
+Lighter,Extended,18,AAPL|AMD|AMZN|BABA|COIN|CRCL|EWY|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA,核心可测,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Lighter,Paradex,10,CRCL|EWY|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK,已上线但低活跃,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Lighter,Orderly,3,GOOGL|NVDA|TSLA,小交集,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Lighter,Helix/Injective,29,AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|COIN|CRCL|DELL|GME|GOOGL|HOOD|INTC|META|MRVL|MSFT|MSTR|MU|NOW|NVDA|ORCL|PLTR|QCOM|RKLB|SNDK|STRC|TSLA|TSM,active市场已证实；L2待逐ticker验收,Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。
+Extended,Paradex,8,CRCL|EWY|INTC|META|MSFT|MSTR|MU|SNDK,已上线但低活跃,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Extended,Orderly,2,NVDA|TSLA,小交集,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Extended,Helix/Injective,17,AAPL|AMD|AMZN|BABA|COIN|CRCL|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA,active市场已证实；L2待逐ticker验收,Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。
+Paradex,Orderly,1,GOOGL,已上线但低活跃,仅 exact ticker 的美国上市股票/ADR/ETF；GOOG 与 GOOGL 不合并，篮子/商品/私募映射已排除
+Paradex,Helix/Injective,9,CRCL|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK,已上线但低活跃,Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。
+Orderly,Helix/Injective,3,GOOGL|NVDA|TSLA,小交集,Injective official active list；exact ticker；GOOG/GOOGL不合并。官方SDK L2已验收NVDA/TSLA，但簿稀疏且level timestamp陈旧，先只读监控。
+Hyperliquid xyz,Aster,53,AAPL|AMAT|AMD|AMZN|ARM|ASML|AVGO|BABA|BE|BX|COIN|COST|CRCL|CRWV|DELL|DKNG|EBAY|EWJ|EWT|EWY|EWZ|GME|GOOGL|HIMS|HOOD|IBM|INTC|LITE|LLY|META|MRVL|MSFT|MSTR|MU|NBIS|NFLX|NOK|NOW|NVDA|ORCL|PLTR|QCOM|RIVN|RKLB|SNDK|STRC|TSLA|TSM|URNM|USAR|WDC|XLE|ZM,单列高费,Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批
+GRVT,Aster,64,AAOI|AAPL|AMAT|AMD|AMZN|ARM|ASML|ASTS|AVGO|BABA|BE|COHR|COIN|CRCL|CRM|CRWD|CRWV|CSCO|DELL|DIS|EWJ|EWT|EWY|EWZ|FLNC|GOOGL|HD|HOOD|IBM|INTC|IREN|IWM|JPM|LITE|LLY|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|NVO|ONDS|ORCL|PLTR|QCOM|QQQ|RKLB|SNDK|SOXL|SPY|TSLA|TSM|UBER|URNM|USAR|UVXY|V|WDC|WMT|XLE,单列高费,Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批
+Lighter,Aster,42,AAOI|AAPL|AMD|AMZN|ARM|ASML|AVGO|BABA|BE|BMNR|COIN|CRCL|CRWV|DELL|EWY|GME|GOOGL|HOOD|IBM|INTC|IWM|LITE|META|MRVL|MSFT|MSTR|MU|NBIS|NOK|NOW|NVDA|ORCL|PLTR|QCOM|QQQ|RKLB|SNDK|SOXL|SPY|STRC|TSLA|TSM,单列高费,Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批
+Extended,Aster,18,AAPL|AMD|AMZN|BABA|COIN|CRCL|EWY|HOOD|INTC|META|MSFT|MSTR|MU|NVDA|ORCL|PLTR|SNDK|TSLA,单列高费,Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批
+Paradex,Aster,10,CRCL|EWY|GOOGL|INTC|META|MRVL|MSFT|MSTR|MU|SNDK,单列高费,Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批
+Orderly,Aster,3,GOOGL|NVDA|TSLA,单列高费,Aster VIP0 股票 maker 10bp/taker 20bp 每次成交；虽覆盖广，不进入低费第一批
+

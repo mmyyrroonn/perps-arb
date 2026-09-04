@@ -1,0 +1,47 @@
+{
+  "universe": [
+    {
+      "name": "xyz:NVDA",
+      "szDecimals": 3,
+      "maxLeverage": 20
+    },
+    {
+      "name": "xyz:TSLA",
+      "szDecimals": 3,
+      "maxLeverage": 20
+    },
+    {
+      "name": "xyz:HOOD",
+      "szDecimals": 3,
+      "maxLeverage": 10,
+      "onlyIsolated": true
+    },
+    {
+      "name": "xyz:MSFT",
+      "szDecimals": 3,
+      "maxLeverage": 20
+    },
+    {
+      "name": "xyz:MU",
+      "szDecimals": 3,
+      "maxLeverage": 10
+    },
+    {
+      "name": "xyz:SNDK",
+      "szDecimals": 3,
+      "maxLeverage": 10
+    },
+    {
+      "name": "xyz:CRCL",
+      "szDecimals": 3,
+      "maxLeverage": 10,
+      "onlyIsolated": true
+    },
+    {
+      "name": "xyz:GONE",
+      "szDecimals": 2,
+      "maxLeverage": 5,
+      "isDelisted": true
+    }
+  ]
+}

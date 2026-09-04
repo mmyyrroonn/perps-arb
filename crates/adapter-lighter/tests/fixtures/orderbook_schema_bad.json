@@ -1,0 +1,9 @@
+{
+  "code": 200,
+  "bids": [
+    { "price": 208.39, "remaining_base_amount": "12.5" }
+  ],
+  "asks": [
+    { "price": "208.42", "remaining_base_amount": "10.0" }
+  ]
+}

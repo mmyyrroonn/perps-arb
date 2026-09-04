@@ -1,0 +1,12 @@
+核验状态,优先级,平台,子市场,类别,链或结算层,当前运营判断,挂牌市场数,有当前中间价市场数,24h成交额大于1万美元市场数,24h成交额大于10万美元市场数,24h成交额大于100万美元市场数,24h名义成交额美元,权益或指数说明,公开API,来源URL,核验时间UTC,备注
+部分核验,P0,Hyperliquid,HIP-3 xyz,链上订单簿Perps,HyperCore,活跃,101,86,86,82,53,2715484450.18,当前主要权益与RWA builder；权益交集待联查,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"POST type=perpDexs；POST type=metaAndAssetCtxs,dex=xyz"
+部分核验,P0,Hyperliquid,HIP-3 flx（Felix Exchange）,链上订单簿Perps,HyperCore,当前无可报价市场,16,0,0,0,0,0,历史有TSLA/NVDA等；本次全部midPx为空,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"不能把历史挂牌当当前可交易"
+部分核验,P0,Hyperliquid,HIP-3 vntl（Ventuals）,链上订单簿Perps,HyperCore,当前无可报价市场,15,0,0,0,0,0,历史Pre-IPO/私营公司合成标的；非直接权益套利,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"本次全部midPx为空"
+部分核验,P1,Hyperliquid,HIP-3 hyna（HyENA）,链上订单簿Perps,HyperCore,活跃,25,21,7,4,0,2760144.40,当前活跃标的为加密资产；未见直接美股腿,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"不进入权益直接套利池"
+部分核验,P0,Hyperliquid,HIP-3 km（Markets by Kinetiq旧命名）,链上订单簿Perps,HyperCore,当前无可报价市场,23,0,0,0,0,0,历史股票与指数市场；本次midPx均为空,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"可能已迁移到mkts；需以symbol前缀区分"
+部分核验,P0,Hyperliquid,HIP-3 cash（dreamcash）,链上订单簿Perps,HyperCore,当前无可报价市场,17,0,0,0,0,0,历史有美股/指数/RWA；本次全部midPx为空,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"旧研究中的cash组合当前不可直接沿用"
+部分核验,P1,Hyperliquid,HIP-3 para（Paragon）,链上订单簿Perps,HyperCore,低活跃,5,4,2,0,0,72182.33,AVGO为唯一直接股票候选；其余为加密指数,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"para:AVGO 24h成交额仅138.67美元"
+部分核验,P0,Hyperliquid,HIP-3 mkts（Markets By Kinetiq）,链上订单簿指数Perps,HyperCore,活跃,23,2,2,2,1,2344023.61,仅mkts:US500与mkts:USTECH有当前价格；属于指数代理,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"不可与SPY/QQQ按绝对价格直接算价差"
+部分核验,P2,Hyperliquid,HIP-3 abcd（ABCDEx）,链上订单簿Perps,HyperCore,无登记资产,0,0,0,0,0,0,无,是,https://api.hyperliquid.xyz/info,2026-07-13T09:59:57Z,"perpDexs返回assetToStreamingOiCap为空"
+部分核验,P0,Binance Alpha,Ondo证券目录,代币化证券现货/分发,BSC/以太坊及接口返回的多链记录,目录活跃,439,,,,,,官方RWA接口返回1317条链-证券记录和439个唯一ticker,是,https://www.binance.com/bapi/defi/v1/public/wallet-direct/buw/wallet/market/token/rwa/stock/detail/list/ai?type=1,2026-07-13T09:59:57Z,"目录数不等于Alpha有订单簿的交易对数；后者待联查"
+部分核验,P0,Binance Alpha,Alpha撮合市场,中心化限价订单簿,Binance Alpha,活跃,1396,,,,,,1396为全部Alpha symbol而非证券数；需与stockState和alphaId交集,是,https://www.binance.com/bapi/defi/v1/public/alpha-trade/get-exchange-info,2026-07-13T09:59:57Z,"接口成功；联查重试中"

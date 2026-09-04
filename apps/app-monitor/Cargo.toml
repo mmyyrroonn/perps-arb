@@ -1,0 +1,55 @@
+[package]
+name = "app-monitor"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lib]
+name = "app_monitor"
+path = "src/lib.rs"
+
+[[bin]]
+name = "perps-monitor"
+path = "src/main.rs"
+
+[dependencies]
+execution-core = { path = "../../crates/execution-core" }
+core-domain = { path = "../../crates/core-domain" }
+instrument-registry = { path = "../../crates/instrument-registry" }
+paper-mvp = { path = "../../crates/paper-mvp" }
+storage = { path = "../../crates/storage" }
+market-data = { path = "../../crates/market-data" }
+opportunity-engine = { path = "../../crates/opportunity-engine" }
+simulation = { path = "../../crates/simulation" }
+reporting = { path = "../../crates/reporting" }
+reference-fx = { path = "../../crates/reference-fx" }
+venue-api = { path = "../../crates/venue-api" }
+adapter-hyperliquid = { path = "../../crates/adapter-hyperliquid" }
+adapter-lighter = { path = "../../crates/adapter-lighter" }
+adapter-grvt = { path = "../../crates/adapter-grvt" }
+clap = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+hex = { workspace = true }
+chrono = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+rust_decimal = { workspace = true }
+rust_decimal_macros = { workspace = true }
+async-trait = { workspace = true }
+tempfile = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+tokio = { workspace = true, features = ["rt-multi-thread", "macros", "test-util"] }
+rust_decimal_macros = { workspace = true }
+
+[[bench]]
+name = "freshness"
+harness = false
+
+[lints]
+workspace = true

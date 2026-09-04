@@ -1,0 +1,120 @@
+{
+  "result": [
+    {
+      "instrument": "NVDA_USDT_Perp",
+      "instrument_hash": "0x036e01",
+      "base": "NVDA",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["ORDERBOOK", "RFQ"],
+      "settlement_period": "PERPETUAL",
+      "tick_size": "0.01",
+      "min_size": "0.01",
+      "base_decimals": 9,
+      "quote_decimals": 6,
+      "funding_interval_hours": 8
+    },
+    {
+      "instrument": "TSLA_USDT_Perp",
+      "instrument_hash": "0x036101",
+      "base": "TSLA",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["ORDERBOOK", "RFQ"],
+      "settlement_period": "PERPETUAL",
+      "tick_size": "0.01",
+      "min_size": "0.01",
+      "base_decimals": 9,
+      "quote_decimals": 6,
+      "funding_interval_hours": 8
+    },
+    {
+      "instrument": "HOOD_USDT_Perp",
+      "instrument_hash": "0x036301",
+      "base": "HOOD",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["ORDERBOOK", "RFQ"],
+      "settlement_period": "PERPETUAL",
+      "tick_size": "0.01",
+      "min_size": "0.01",
+      "base_decimals": 9,
+      "quote_decimals": 6,
+      "max_position_size": "54000.0",
+      "min_notional": "5.0"
+    },
+    {
+      "instrument": "MSFT_USDT_Perp",
+      "instrument_hash": "0x037b01",
+      "base": "MSFT",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["ORDERBOOK", "RFQ"],
+      "settlement_period": "PERPETUAL",
+      "tick_size": "0.01",
+      "min_size": "0.01"
+    },
+    {
+      "instrument": "MU_USDT_Perp",
+      "instrument_hash": "0x037901",
+      "base": "MU",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["ORDERBOOK", "RFQ"],
+      "settlement_period": "PERPETUAL",
+      "tick_size": "0.01",
+      "min_size": "0.01"
+    },
+    {
+      "instrument": "SNDK_USDT_Perp",
+      "instrument_hash": "0x037a01",
+      "base": "SNDK",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["ORDERBOOK", "RFQ"],
+      "settlement_period": "PERPETUAL",
+      "tick_size": "0.01",
+      "min_size": "0.01"
+    },
+    {
+      "instrument": "CRCL_USDT_Perp",
+      "instrument_hash": "0x036601",
+      "base": "CRCL",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["ORDERBOOK", "RFQ"],
+      "settlement_period": "PERPETUAL",
+      "tick_size": "0.01",
+      "min_size": "0.01"
+    },
+    {
+      "instrument": "ETH_USDT_Perp",
+      "instrument_hash": "0x000001",
+      "base": "ETH",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["ORDERBOOK"],
+      "settlement_period": "PERPETUAL",
+      "tick_size": "0.1",
+      "min_size": "0.001"
+    },
+    {
+      "instrument": "RFQ_ONLY_USDT_Perp",
+      "base": "RFQONLY",
+      "quote": "USDT",
+      "kind": "PERPETUAL",
+      "venues": ["RFQ"],
+      "tick_size": "0.01",
+      "min_size": "0.01"
+    },
+    {
+      "instrument": "BTC_USDT_Fut_20Oct23",
+      "base": "BTC",
+      "quote": "USDT",
+      "kind": "FUTURE",
+      "venues": ["ORDERBOOK"],
+      "tick_size": "0.1",
+      "min_size": "0.001"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+//! Authoritative in-memory market-data foundations for the paper MVP.
+pub mod acceptance;
+pub mod book;
+pub mod config;
+pub mod episode;
+pub mod execution;
+pub mod fx_valuation;
+pub mod ledger;
+pub mod model;
+pub mod pricing;
+pub mod reference;
+pub mod report;
+pub mod sequencer;
+pub mod service;
+pub use acceptance::*;
+pub use book::*;
+pub use config::*;
+pub use episode::*;
+pub use execution::*;
+pub use fx_valuation::*;
+pub use ledger::*;
+pub use model::*;
+pub use pricing::*;
+pub use reference::*;
+pub use report::*;
+pub use sequencer::*;
+pub use service::*;

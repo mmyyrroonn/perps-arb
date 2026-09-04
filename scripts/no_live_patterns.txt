@@ -1,0 +1,41 @@
+# no-live / no-auth / no-order scan patterns (single source, T22).
+# One extended regex per line; both no_live_scan.ps1 and no_live_scan.sh read
+# this file. Lines starting with # and blank lines are ignored.
+# Scanned roots: crates/, apps/, config/.
+
+# Live package / feature flags
+app-live
+feature[[:space:]]*=[[:space:]]*"live"
+
+# Credentials / secrets
+private_key
+api_secret
+api_key[[:space:]]*=
+API_SECRET
+PRIVATE_KEY
+Authorization:[[:space:]]*Bearer
+X-API-KEY
+mnemonic
+seed_phrase
+
+# Wallet / L1 signing
+sign_l1_action
+wallet.*sign
+eth_sign
+sign_typed_data
+secp256k1::
+
+# Order / fund movement (public boundary)
+submit_order[[:space:]]*\(
+place_order[[:space:]]*\(
+cancel_order[[:space:]]*\(
+withdraw
+
+# Authenticated private streams
+private_ws
+private_stream
+authenticated_stream
+
+# Signing SDK crates (dependency graph intent; string form in source)
+ethers::sign
+alloy::signers

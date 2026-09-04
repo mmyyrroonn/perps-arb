@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "data": {
+    "market": "NVDA_24_5-USD",
+    "bid": [
+      { "qty": "1.0", "price": 208.39 }
+    ],
+    "ask": [
+      { "qty": "1.0", "price": "208.42" }
+    ]
+  }
+}
